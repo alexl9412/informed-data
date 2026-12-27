@@ -1,12 +1,37 @@
 {
-  "lastUpdated": "2026-12-26T11:28:33Z",
+  "lastUpdated": "2026-12-27T19:00:00Z",
   "sourceUpdated": "2026-12-14",
   "congress": 120,
+  "background": "Before 2025, only two states had voluntarily redrawn their maps mid-decade since 1970, according to Ballotpedia. The current round began in 2025, when Texas enacted a new map and other states followed. On April 29, 2026, in Louisiana v. Callais, the U.S. Supreme Court held that Louisiana's map was an unconstitutional racial gerrymander, and that a map violates Section 2 of the Voting Rights Act only when the evidence strongly suggests a state intentionally drew districts to give minority voters less opportunity because of their race. After the ruling, Louisiana enacted a new map, Alabama's 2023 map took effect, and other states considered new maps.",
+  "backgroundSources": [
+    {
+      "title": "Ballotpedia: Redistricting Ahead of the 2026 Elections",
+      "url": "https://ballotpedia.org/Redistricting_ahead_of_the_2026_elections"
+    },
+    {
+      "title": "U.S. Supreme Court: Louisiana v. Callais (Apr. 29, 2026)",
+      "url": "https://www.supremecourt.gov/opinions/25pdf/24-109_21o3.pdf"
+    },
+    {
+      "title": "NCSL: Changing the Maps",
+      "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+    }
+  ],
   "sources": [
     {
       "title": "NCSL: Changing the Maps",
       "subtitle": "Tracking mid-decade redistricting, by the National Conference of State Legislatures",
       "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+    },
+    {
+      "title": "U.S. Supreme Court: Louisiana v. Callais (Apr. 29, 2026)",
+      "url": "https://www.supremecourt.gov/opinions/25pdf/24-109_21o3.pdf",
+      "subtitle": "The Supreme Court's opinion on Louisiana's congressional map and Section 2 of the Voting Rights Act"
+    },
+    {
+      "title": "Ballotpedia: Redistricting Ahead of the 2026 Elections",
+      "subtitle": "Mid-decade redistricting history and state-by-state coverage",
+      "url": "https://ballotpedia.org/Redistricting_ahead_of_the_2026_elections"
     },
     {
       "title": "All About Redistricting",
@@ -28,23 +53,53 @@
       "events": [
         {
           "date": "2026-12-16",
-          "text": "The U.S. Supreme Court formally vacated the order that had blocked the 2023 map. Litigation over the map continues in the trial court."
+          "text": "The U.S. Supreme Court formally vacated the order that had blocked the 2023 map. Litigation over the map continues in the trial court.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-08-11",
-          "text": "Special primary elections were held in the districts affected by the map change."
+          "text": "Special primary elections were held in the districts affected by the map change.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-06-02",
-          "text": "The U.S. Supreme Court stayed that decision, allowing the 2023 map to be used in the four affected districts, whose primaries were postponed to August."
+          "text": "The U.S. Supreme Court stayed that decision, allowing the 2023 map to be used in the four affected districts, whose primaries were postponed to August.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-05-26",
-          "text": "The federal court restored the court-drawn map."
+          "text": "The federal court restored the court-drawn map.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-05-11",
-          "text": "The U.S. Supreme Court vacated a federal court order blocking the legislature's 2023 map and sent the case back for the court to reconsider."
+          "text": "The U.S. Supreme Court vacated a federal court order blocking the legislature's 2023 map and sent the case back for the court to reconsider.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         }
       ],
       "sources": [
@@ -70,15 +125,33 @@
       "events": [
         {
           "date": "2026-01",
-          "text": "A three-judge federal court declined to block the map."
+          "text": "A three-judge federal court declined to block the map.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2025-11-04",
-          "text": "Voters approved Proposition 50."
+          "text": "Voters approved Proposition 50.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2025-08-21",
-          "text": "The governor signed the proposed constitutional amendment and the map bill (AB 604), and the measure went to a Nov. 4 special election."
+          "text": "The governor signed the proposed constitutional amendment and the map bill (AB 604), and the measure went to a Nov. 4 special election.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         }
       ],
       "sources": [
@@ -100,15 +173,33 @@
       "events": [
         {
           "date": "2026-05-26",
-          "text": "A state trial court declined to block the map. Challenges in state and federal court are pending."
+          "text": "A state trial court declined to block the map. Challenges in state and federal court are pending.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-05-04",
-          "text": "The governor signed the new congressional map (HB 1-D), which the legislature passed on Apr. 29."
+          "text": "The governor signed the new congressional map (HB 1-D), which the legislature passed on Apr. 29.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-02",
-          "text": "The Florida Supreme Court rejected challenges to the governor's authority to call a special redistricting session."
+          "text": "The Florida Supreme Court rejected challenges to the governor's authority to call a special redistricting session.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         }
       ],
       "sources": [
@@ -126,31 +217,71 @@
       "state": "LA",
       "status": "newMap",
       "mapInEffect": "2026 map",
-      "summary": "In Louisiana v. Callais, the U.S. Supreme Court held that Louisiana's previous congressional map was an unconstitutional racial gerrymander. The legislature then enacted a new map, and the state moved its congressional primaries to Nov. 3, 2026, with general elections on Dec. 12, 2026.",
+      "summary": "In Louisiana v. Callais, the U.S. Supreme Court held that Louisiana's previous congressional map was an unconstitutional racial gerrymander. The legislature then enacted a new map, and the state moved its congressional primaries to Nov. 3, 2026, with general elections on Dec. 12, 2026. A challenge to the new map is pending.",
       "events": [
         {
           "date": "2026-12-12",
-          "text": "Congressional general elections were held under the new map."
+          "text": "Congressional general elections were held under the new map.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-11-03",
-          "text": "Congressional primaries were held under the new map."
+          "text": "Congressional primaries were held under the new map.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-05-29",
-          "text": "The legislature enacted a new congressional map."
+          "text": "The legislature enacted a new congressional map.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-05-04",
-          "text": "At Louisiana's request, the U.S. Supreme Court issued its judgment in Louisiana v. Callais immediately, instead of after the usual waiting period, so the legislature could redistrict."
+          "text": "At Louisiana's request, the U.S. Supreme Court issued its judgment in Louisiana v. Callais immediately, instead of after the usual waiting period, so the legislature could redistrict.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-04-30",
-          "text": "The governor suspended the congressional primaries already underway."
+          "text": "The governor suspended the congressional primaries already underway.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-04-29",
-          "text": "The U.S. Supreme Court decided Louisiana v. Callais."
+          "text": "The U.S. Supreme Court decided Louisiana v. Callais.",
+          "sources": [
+            {
+              "title": "U.S. Supreme Court: Louisiana v. Callais (Apr. 29, 2026)",
+              "url": "https://www.supremecourt.gov/opinions/25pdf/24-109_21o3.pdf"
+            },
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         }
       ],
       "sources": [
@@ -165,6 +296,10 @@
         {
           "title": "All About Redistricting (Loyola Law School): Louisiana",
           "url": "https://redistricting.lls.edu/state/louisiana/"
+        },
+        {
+          "title": "PolicyMap: Redistricting Tracker",
+          "url": "https://www.policymap.com/blog/redistricting-tracker"
         }
       ]
     },
@@ -176,11 +311,23 @@
       "events": [
         {
           "date": "2025-11-26",
-          "text": "A three-judge federal court declined to block the map."
+          "text": "A three-judge federal court declined to block the map.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2025-10-22",
-          "text": "The legislature enacted a new congressional map."
+          "text": "The legislature enacted a new congressional map.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         }
       ],
       "sources": [
@@ -202,7 +349,13 @@
       "events": [
         {
           "date": "2025-10-31",
-          "text": "The Ohio Redistricting Commission unanimously adopted a new congressional map for the rest of the decade."
+          "text": "The Ohio Redistricting Commission unanimously adopted a new congressional map for the rest of the decade.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         }
       ],
       "sources": [
@@ -223,8 +376,28 @@
       "summary": "Tennessee repealed a state law that prohibited mid-decade congressional redistricting, then adopted a new congressional map.",
       "events": [
         {
+          "date": "2026-10",
+          "text": "Federal courts dismissed both challenges to the map.",
+          "sources": [
+            {
+              "title": "All About Redistricting (Loyola Law School): Tennessee",
+              "url": "https://redistricting.lls.edu/state/tennessee/"
+            },
+            {
+              "title": "PolicyMap: Redistricting Tracker",
+              "url": "https://www.policymap.com/blog/redistricting-tracker"
+            }
+          ]
+        },
+        {
           "date": "2026-05-07",
-          "text": "The legislature repealed the state's ban on mid-decade redistricting and adopted a new congressional map, which the governor signed the same day."
+          "text": "The legislature repealed the state's ban on mid-decade redistricting and adopted a new congressional map, which the governor signed the same day.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         }
       ],
       "sources": [
@@ -242,23 +415,67 @@
       "state": "TX",
       "status": "newMap",
       "mapInEffect": "2025 map",
-      "summary": "Texas enacted a new congressional map in August 2025. A federal court blocked it, finding that race likely predominated in how it was drawn, but the U.S. Supreme Court stayed that order pending appeal, so the 2025 map is in effect.",
+      "summary": "Texas enacted a new congressional map in August 2025. A federal court blocked it, finding that race likely predominated in how it was drawn. The U.S. Supreme Court stayed that order, then reversed it in April 2026, so the 2025 map is in effect.",
       "events": [
         {
+          "date": "2026-05-29",
+          "text": "The U.S. Supreme Court issued its judgment, ending the lower court's order.",
+          "sources": [
+            {
+              "title": "U.S. Supreme Court: Docket No. 25-845",
+              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-845.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-04-27",
+          "text": "The U.S. Supreme Court summarily reversed the lower court's order blocking the 2025 map.",
+          "sources": [
+            {
+              "title": "U.S. Supreme Court: Docket No. 25-845",
+              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-845.html"
+            }
+          ]
+        },
+        {
           "date": "2025-12-04",
-          "text": "The U.S. Supreme Court issued a final stay of the lower court's order, keeping the 2025 map in effect."
+          "text": "The U.S. Supreme Court issued a final stay of the lower court's order, keeping the 2025 map in effect.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2025-11-21",
-          "text": "The U.S. Supreme Court temporarily stayed the lower court's order."
+          "text": "The U.S. Supreme Court temporarily stayed the lower court's order.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2025-11-18",
-          "text": "A federal court blocked the 2025 map with a preliminary injunction, finding that race likely predominated in how it was drawn."
+          "text": "A federal court blocked the 2025 map with a preliminary injunction, finding that race likely predominated in how it was drawn.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2025-08-29",
-          "text": "The legislature enacted a new congressional map."
+          "text": "The legislature enacted a new congressional map.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         }
       ],
       "sources": [
@@ -269,6 +486,10 @@
         {
           "title": "All About Redistricting (Loyola Law School): Texas",
           "url": "https://redistricting.lls.edu/state/texas/"
+        },
+        {
+          "title": "U.S. Supreme Court: Docket No. 25-845",
+          "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25-845.html"
         }
       ]
     },
@@ -280,23 +501,53 @@
       "events": [
         {
           "date": "2026-04-30",
-          "text": "An effort to repeal Proposition 4 by ballot initiative failed to gather enough signatures to qualify."
+          "text": "An effort to repeal Proposition 4 by ballot initiative failed to gather enough signatures to qualify.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-02",
-          "text": "Courts ruled against lawmakers' appeal of the order."
+          "text": "Courts ruled against lawmakers' appeal of the order.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2025-11-10",
-          "text": "The court rejected the legislature's map and criteria and ordered a substitute map for the 2026 elections."
+          "text": "The court rejected the legislature's map and criteria and ordered a substitute map for the 2026 elections.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2025-10-06",
-          "text": "The legislature passed a new map (SB 1012) and new redistricting criteria (SB 1011)."
+          "text": "The legislature passed a new map (SB 1012) and new redistricting criteria (SB 1011).",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2025-08-25",
-          "text": "A state court struck down the congressional map, holding that the legislature had overridden the redistricting process voters adopted with Proposition 4."
+          "text": "A state court struck down the congressional map, holding that the legislature had overridden the redistricting process voters adopted with Proposition 4.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         }
       ],
       "sources": [
@@ -314,47 +565,125 @@
       "state": "MO",
       "status": "blocked",
       "mapInEffect": "2022 map",
-      "summary": "Missouri adopted a new congressional map in 2025, and opponents petitioned for a referendum to repeal it. The 2026 primaries were held under the 2025 map. The Missouri Supreme Court then ruled the referendum valid and paused the map until the vote, and the U.S. Supreme Court stayed federal court orders that would have restored it. Voters repealed the map in November 2026, and the 2022 map is in effect.",
+      "summary": "Missouri adopted a new congressional map in 2025, and opponents petitioned for a referendum to repeal it. The 2026 primaries were held under the 2025 map. The Missouri Supreme Court then ruled the referendum valid and paused the map until the vote, and the U.S. Supreme Court stayed federal court orders that would have restored it. Voters repealed the map in November 2026, with 61% voting against it, and the 2022 map is in effect.",
       "events": [
         {
+          "date": "2026-12",
+          "text": "People Not Politicians, the group behind the referendum, asked the U.S. Supreme Court to vacate a federal appeals court ruling on the 2025 map as moot.",
+          "sources": [
+            {
+              "title": "ABC 17 News: Group Asks Supreme Court to Vacate Ruling (Dec. 25, 2026)",
+              "url": "https://abc17news.com/politics/missouri-politics/2026/12/25/group-urges-supreme-court-to-vacate-lower-courts-missouri-first-congressional-map-ruling/"
+            },
+            {
+              "title": "News Tribune: Group Asks Supreme Court to Vacate Ruling (Dec. 25, 2026)",
+              "url": "https://www.newstribune.com/news/2026/dec/25/group-asks-supreme-court-to-vacate-ruling-on/"
+            }
+          ]
+        },
+        {
           "date": "2026-11-03",
-          "text": "Voters repealed the 2025 map, rejecting Proposition A."
+          "text": "Voters repealed the 2025 map, rejecting Proposition A.",
+          "sources": [
+            {
+              "title": "Ballotpedia: Missouri Congressional Map Referendum (2026)",
+              "url": "https://ballotpedia.org/Missouri_Congressional_Map_Referendum_(2026)"
+            },
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-09-25",
-          "text": "The U.S. Supreme Court stayed that order, so the 2022 map was used in the 2026 general election."
+          "text": "The U.S. Supreme Court stayed that order, so the 2022 map was used in the 2026 general election.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-09-21",
-          "text": "A federal appeals court directed that the 2025 map be restored, and the trial court ordered it the same day."
+          "text": "A federal appeals court directed that the 2025 map be restored, and the trial court ordered it the same day.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-09-10",
-          "text": "The U.S. Supreme Court stayed a federal court order that would have reinstated the 2025 map."
+          "text": "The U.S. Supreme Court stayed a federal court order that would have reinstated the 2025 map.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-09-08",
-          "text": "The U.S. Supreme Court declined to stay the Missouri Supreme Court's decision."
+          "text": "The U.S. Supreme Court declined to stay the Missouri Supreme Court's decision.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-09-03",
-          "text": "The Missouri Supreme Court ruled the referendum qualified for the ballot, paused the 2025 map, and put the 2022 map back in effect for the general election."
+          "text": "The Missouri Supreme Court ruled the referendum qualified for the ballot, paused the 2025 map, and put the 2022 map back in effect for the general election.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-08-04",
-          "text": "The secretary of state declared the referendum petition invalid."
+          "text": "The secretary of state declared the referendum petition invalid.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
-          "date": "2026-08",
-          "text": "Congressional primaries were held under the 2025 map."
+          "date": "2026-08-04",
+          "text": "Congressional primaries were held under the 2025 map.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-05-12",
-          "text": "The Missouri Supreme Court ruled the 2025 map would stay in effect while referendum signatures were reviewed."
+          "text": "The Missouri Supreme Court ruled the 2025 map would stay in effect while referendum signatures were reviewed.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2025-09-28",
-          "text": "The governor signed a new congressional map into law."
+          "text": "The governor signed a new congressional map into law.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         }
       ],
       "sources": [
@@ -380,23 +709,53 @@
       "events": [
         {
           "date": "2026-05-08",
-          "text": "The Virginia Supreme Court struck down the amendment and the 2026 map. The U.S. Supreme Court later denied review."
+          "text": "The Virginia Supreme Court struck down the amendment and the 2026 map. The U.S. Supreme Court later denied review.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-04-21",
-          "text": "Voters approved the amendment in a special election."
+          "text": "Voters approved the amendment in a special election.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-02-20",
-          "text": "The legislature passed, and the governor signed, a congressional map (HB 29) to take effect if voters approved the amendment."
+          "text": "The legislature passed, and the governor signed, a congressional map (HB 29) to take effect if voters approved the amendment.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-01-16",
-          "text": "The legislature approved the amendment a second time (HJ 4), in its regular session."
+          "text": "The legislature approved the amendment a second time (HJ 4), in its regular session.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2025-10-31",
-          "text": "The legislature first approved the amendment (HJ 6007), in a special session."
+          "text": "The legislature first approved the amendment (HJ 6007), in a special session.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         }
       ],
       "sources": [
@@ -418,27 +777,63 @@
       "events": [
         {
           "date": "2026-11-03",
-          "text": "Voters approved Question 3."
+          "text": "Voters approved Question 3.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-09-03",
-          "text": "The Maryland Supreme Court restored the amendment to the ballot with a revised summary."
+          "text": "The Maryland Supreme Court restored the amendment to the ballot with a revised summary.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-08-26",
-          "text": "A state court blocked the amendment from the ballot, ruling its summary misleading."
+          "text": "A state court blocked the amendment from the ballot, ruling its summary misleading.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-08-04",
-          "text": "The legislature passed HB 2100, sending the amendment to the November ballot. The governor signed it the next day."
+          "text": "The legislature passed HB 2100, sending the amendment to the November ballot. The governor signed it the next day.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-04-13",
-          "text": "The regular session ended without Senate action on HB 488, which would have drawn a new map."
+          "text": "The regular session ended without Senate action on HB 488, which would have drawn a new map.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-02-02",
-          "text": "The House passed HB 488, which would have drawn a new congressional map."
+          "text": "The House passed HB 488, which would have drawn a new congressional map.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         }
       ],
       "sources": [
@@ -460,39 +855,123 @@
       "events": [
         {
           "date": "2026-06-17",
-          "text": "The legislature passed the proposed amendment (SB 10637) for the first time."
+          "text": "The legislature passed the proposed amendment (SB 10637) for the first time.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-03-19",
-          "text": "The parties dismissed a lawsuit over the 11th District."
+          "text": "The parties dismissed a lawsuit over the 11th District.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-03-02",
-          "text": "The U.S. Supreme Court stayed a state court order to redraw the 11th District."
+          "text": "The U.S. Supreme Court stayed a state court order to redraw the 11th District.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-21",
+          "text": "A state court ordered the 11th District redrawn.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         }
       ],
       "sources": [
         {
           "title": "NCSL: Changing the Maps",
           "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+        },
+        {
+          "title": "All About Redistricting (Loyola Law School): New York",
+          "url": "https://redistricting.lls.edu/state/new-york/"
         }
       ]
     },
     {
       "state": "GA",
       "status": "noChange",
-      "mapInEffect": "2021 map",
-      "summary": "The governor called a special session to consider new maps for the 2028 elections, but the legislature declined to take up redistricting. No further action is expected in 2026.",
+      "mapInEffect": "2023 map",
+      "summary": "Georgia's legislature enacted its current congressional map in December 2023 after a federal court found its 2021 map violated the Voting Rights Act. After Louisiana v. Callais, the governor called a special session to consider new maps for the 2028 elections, but the legislature declined to take up redistricting.",
       "events": [
         {
+          "date": "2026-08-25",
+          "text": "The U.S. Court of Appeals for the Eleventh Circuit vacated the rulings that had found the 2021 map violated the Voting Rights Act, citing Louisiana v. Callais.",
+          "sources": [
+            {
+              "title": "All About Redistricting (Loyola Law School): Georgia",
+              "url": "https://redistricting.lls.edu/state/georgia/"
+            }
+          ]
+        },
+        {
           "date": "2026-06-17",
-          "text": "The legislature convened in special session and declined to take up redistricting."
+          "text": "The legislature convened in special session and declined to take up redistricting.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
+        },
+        {
+          "date": "2026-05-13",
+          "text": "The governor called a special session to begin June 17.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            },
+            {
+              "title": "All About Redistricting (Loyola Law School): Georgia",
+              "url": "https://redistricting.lls.edu/state/georgia/"
+            }
+          ]
+        },
+        {
+          "date": "2023-12-28",
+          "text": "A federal court approved the congressional map the legislature enacted in December 2023.",
+          "sources": [
+            {
+              "title": "All About Redistricting (Loyola Law School): Georgia",
+              "url": "https://redistricting.lls.edu/state/georgia/"
+            },
+            {
+              "title": "Ballotpedia: Redistricting in Georgia",
+              "url": "https://ballotpedia.org/Redistricting_in_Georgia"
+            }
+          ]
         }
       ],
       "sources": [
         {
           "title": "NCSL: Changing the Maps",
           "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+        },
+        {
+          "title": "All About Redistricting (Loyola Law School): Georgia",
+          "url": "https://redistricting.lls.edu/state/georgia/"
+        },
+        {
+          "title": "Ballotpedia: Redistricting in Georgia",
+          "url": "https://ballotpedia.org/Redistricting_in_Georgia"
         }
       ]
     },
@@ -504,11 +983,23 @@
       "events": [
         {
           "date": "2025-12-11",
-          "text": "The Senate voted down the new map."
+          "text": "The Senate voted down the new map.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2025-11-03",
-          "text": "A special session on redistricting, called by the governor, began."
+          "text": "A special session on redistricting, called by the governor, began.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         }
       ],
       "sources": [
@@ -526,7 +1017,13 @@
       "events": [
         {
           "date": "2026-12-11",
-          "text": "The legislature enacted new state House and Senate maps."
+          "text": "The legislature enacted new state House and Senate maps.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         }
       ],
       "sources": [
@@ -548,11 +1045,23 @@
       "events": [
         {
           "date": "2026-05-26",
-          "text": "The Senate rejected new maps, on the day early voting began in the June 9 primary."
+          "text": "The Senate rejected new maps, on the day early voting began in the June 9 primary.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         },
         {
           "date": "2026-05-15",
-          "text": "The legislature convened in special session at the governor's order."
+          "text": "The legislature convened in special session at the governor's order.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         }
       ],
       "sources": [
@@ -570,13 +1079,166 @@
       "events": [
         {
           "date": "2026-03-12",
-          "text": "HJR 4209 died in the House when the session adjourned."
+          "text": "HJR 4209 died in the House when the session adjourned.",
+          "sources": [
+            {
+              "title": "NCSL: Changing the Maps",
+              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
         }
       ],
       "sources": [
         {
           "title": "NCSL: Changing the Maps",
           "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+        }
+      ]
+    },
+    {
+      "state": "CO",
+      "status": "noChange",
+      "mapInEffect": "2021 map",
+      "summary": "Several ballot initiatives proposed redrawing Colorado's congressional districts. The Colorado Supreme Court blocked five for violating the state's single-subject rule, and voters rejected Amendment 86, which needed 55% to pass. The map drawn by the state's independent commission in 2021 remains in effect.",
+      "events": [
+        {
+          "date": "2026-11-03",
+          "text": "Voters rejected Amendment 86: 46.9% voted yes and 53.1% voted no. The amendment needed 55% to pass.",
+          "sources": [
+            {
+              "title": "Colorado Secretary of State: 2026 Ballot Measures",
+              "url": "https://www.sos.state.co.us/pubs/elections/Initiatives/ballot/contacts/2026.html"
+            },
+            {
+              "title": "Colorado Sun: Voters Reject Amendment 86 (Nov. 6, 2026)",
+              "url": "https://coloradosun.com/2026/11/06/amendment-86-voters-reject-congressional-redistricting/"
+            }
+          ]
+        },
+        {
+          "date": "2026-06-29",
+          "text": "The Colorado Supreme Court blocked five redistricting initiatives for violating the single-subject rule.",
+          "sources": [
+            {
+              "title": "Ballotpedia News: Colorado's Redistricting Measures Blocked (Jul. 14, 2026)",
+              "url": "https://news.ballotpedia.org/2026/07/14/colorados-pre-2028-redistricting-measures-blocked-but-mid-decade-redistricting-potential-continues-in-three-other-states/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "Colorado Secretary of State: 2026 Ballot Measures",
+          "url": "https://www.sos.state.co.us/pubs/elections/Initiatives/ballot/contacts/2026.html"
+        },
+        {
+          "title": "Colorado Sun: Voters Reject Amendment 86 (Nov. 6, 2026)",
+          "url": "https://coloradosun.com/2026/11/06/amendment-86-voters-reject-congressional-redistricting/"
+        },
+        {
+          "title": "Ballotpedia News: Colorado's Redistricting Measures Blocked (Jul. 14, 2026)",
+          "url": "https://news.ballotpedia.org/2026/07/14/colorados-pre-2028-redistricting-measures-blocked-but-mid-decade-redistricting-potential-continues-in-three-other-states/"
+        }
+      ]
+    },
+    {
+      "state": "WI",
+      "status": "litigationPending",
+      "mapInEffect": "2022 map",
+      "summary": "Two lawsuits in state court challenge Wisconsin's congressional map, one alleging undue partisanship and the other an anti-competitive gerrymander. In 2025, the Wisconsin Supreme Court declined to reconsider the map before the 2026 elections. The map adopted in 2022 remains in effect while the cases are pending.",
+      "events": [
+        {
+          "date": "2025-06-25",
+          "text": "The Wisconsin Supreme Court declined to reconsider the congressional map before the 2026 elections.",
+          "sources": [
+            {
+              "title": "All About Redistricting (Loyola Law School): Wisconsin",
+              "url": "https://redistricting.lls.edu/state/wisconsin/"
+            }
+          ]
+        },
+        {
+          "date": "2025",
+          "text": "Two lawsuits challenging the congressional map were filed in Dane County Circuit Court: Bothfeld v. Wisconsin Elections Commission and Wisconsin Business Leaders for Democracy v. Wisconsin Elections Commission.",
+          "sources": [
+            {
+              "title": "All About Redistricting (Loyola Law School): Wisconsin",
+              "url": "https://redistricting.lls.edu/state/wisconsin/"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "All About Redistricting (Loyola Law School): Wisconsin",
+          "url": "https://redistricting.lls.edu/state/wisconsin/"
+        },
+        {
+          "title": "Geocodio: Redistricting Tracker",
+          "url": "https://www.geocod.io/redistricting"
+        }
+      ]
+    },
+    {
+      "state": "KS",
+      "status": "noChange",
+      "mapInEffect": "2022 map",
+      "summary": "Kansas lawmakers considered redrawing the congressional map. A petition to call a special session fell short, and the House speaker declined to bring a map to a vote, with supporters about 20 votes short of the 84 needed in the House to override the governor's expected veto.",
+      "events": [
+        {
+          "date": "2026-01",
+          "text": "The House speaker declined to bring redistricting legislation to a vote.",
+          "sources": [
+            {
+              "title": "PolicyMap: Redistricting Tracker",
+              "url": "https://www.policymap.com/blog/redistricting-tracker"
+            },
+            {
+              "title": "VoteHub: Redistricting",
+              "url": "https://votehub.com/2025/08/15/2025-redistricting/"
+            }
+          ]
+        },
+        {
+          "date": "2025-11",
+          "text": "A petition to call a special session on redistricting fell ten signatures short of the two-thirds required.",
+          "sources": [
+            {
+              "title": "PolicyMap: Redistricting Tracker",
+              "url": "https://www.policymap.com/blog/redistricting-tracker"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "PolicyMap: Redistricting Tracker",
+          "url": "https://www.policymap.com/blog/redistricting-tracker"
+        },
+        {
+          "title": "VoteHub: Redistricting",
+          "url": "https://votehub.com/2025/08/15/2025-redistricting/"
+        },
+        {
+          "title": "Geocodio: Redistricting Tracker",
+          "url": "https://www.geocod.io/redistricting"
+        }
+      ]
+    },
+    {
+      "state": "IL",
+      "status": "noChange",
+      "mapInEffect": "2021 map",
+      "summary": "Illinois lawmakers discussed redrawing the congressional map, but no congressional redistricting bill was formally introduced, and legislative leaders said a further redraw wasn't achievable.",
+      "events": [],
+      "sources": [
+        {
+          "title": "PolicyMap: Redistricting Tracker",
+          "url": "https://www.policymap.com/blog/redistricting-tracker"
+        },
+        {
+          "title": "VoteHub: Redistricting",
+          "url": "https://votehub.com/2025/08/15/2025-redistricting/"
         }
       ]
     }
