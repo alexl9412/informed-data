@@ -1,15 +1,15 @@
 {
-  "lastUpdated": "2026-12-27T19:00:00Z",
+  "lastUpdated": "2026-12-27T20:00:00Z",
   "sourceUpdated": "2026-12-14",
   "congress": 120,
-  "background": "Before 2025, only two states had voluntarily redrawn their maps mid-decade since 1970, according to Ballotpedia. The current round began in 2025, when Texas enacted a new map and other states followed. On April 29, 2026, in Louisiana v. Callais, the U.S. Supreme Court held that Louisiana's map was an unconstitutional racial gerrymander, and that a map violates Section 2 of the Voting Rights Act only when the evidence strongly suggests a state intentionally drew districts to give minority voters less opportunity because of their race. After the ruling, Louisiana enacted a new map, Alabama's 2023 map took effect, and other states considered new maps.",
+  "background": "Before 2025, only two states had voluntarily redrawn their maps mid-decade since 1970, according to Ballotpedia. The current round began in 2025, when Texas enacted a new map and other states followed. On April 29, 2026, in *Louisiana v. Callais*, the U.S. Supreme Court held that Louisiana's map was an unconstitutional racial gerrymander, and that a map violates Section 2 of the Voting Rights Act only when the evidence strongly suggests a state intentionally drew districts to give minority voters less opportunity because of their race. After the ruling, Louisiana enacted a new map, Alabama's 2023 map took effect, and other states considered new maps.",
   "backgroundSources": [
     {
       "title": "Ballotpedia: Redistricting Ahead of the 2026 Elections",
       "url": "https://ballotpedia.org/Redistricting_ahead_of_the_2026_elections"
     },
     {
-      "title": "U.S. Supreme Court: Louisiana v. Callais (Apr. 29, 2026)",
+      "title": "U.S. Supreme Court: *Louisiana v. Callais* (Apr. 29, 2026)",
       "url": "https://www.supremecourt.gov/opinions/25pdf/24-109_21o3.pdf"
     },
     {
@@ -24,7 +24,7 @@
       "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
     },
     {
-      "title": "U.S. Supreme Court: Louisiana v. Callais (Apr. 29, 2026)",
+      "title": "U.S. Supreme Court: *Louisiana v. Callais* (Apr. 29, 2026)",
       "url": "https://www.supremecourt.gov/opinions/25pdf/24-109_21o3.pdf",
       "subtitle": "The Supreme Court's opinion on Louisiana's congressional map and Section 2 of the Voting Rights Act"
     },
@@ -49,7 +49,7 @@
       "state": "AL",
       "status": "newMap",
       "mapInEffect": "2023 map",
-      "summary": "In 2023, Alabama's legislature enacted a congressional map that courts rejected, and a court-drawn map was used instead. After the Supreme Court's April 2026 decision in Louisiana v. Callais changed how courts evaluate the use of race in redistricting, the Supreme Court allowed the legislature's 2023 map to take effect in place of the court-drawn map.",
+      "summary": "In 2023, Alabama's legislature enacted a congressional map that courts rejected, and a court-drawn map was used instead. After the Supreme Court's April 2026 decision in *Louisiana v. Callais* changed how courts evaluate the use of race in redistricting, the Supreme Court allowed the legislature's 2023 map to take effect in place of the court-drawn map.",
       "events": [
         {
           "date": "2026-12-16",
@@ -108,7 +108,7 @@
           "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
         },
         {
-          "title": "U.S. Supreme Court: Louisiana v. Callais (Apr. 29, 2026)",
+          "title": "U.S. Supreme Court: *Louisiana v. Callais* (Apr. 29, 2026)",
           "url": "https://www.supremecourt.gov/opinions/25pdf/24-109_21o3.pdf"
         },
         {
@@ -217,7 +217,7 @@
       "state": "LA",
       "status": "newMap",
       "mapInEffect": "2026 map",
-      "summary": "In Louisiana v. Callais, the U.S. Supreme Court held that Louisiana's previous congressional map was an unconstitutional racial gerrymander. The legislature then enacted a new map, and the state moved its congressional primaries to Nov. 3, 2026, with general elections on Dec. 12, 2026. A challenge to the new map is pending.",
+      "summary": "In *Louisiana v. Callais*, the U.S. Supreme Court held that Louisiana's previous congressional map was an unconstitutional racial gerrymander. The legislature then enacted a new map, and the state moved its congressional primaries to Nov. 3, 2026, with general elections on Dec. 12, 2026. A challenge to the new map is pending.",
       "events": [
         {
           "date": "2026-12-12",
@@ -251,7 +251,7 @@
         },
         {
           "date": "2026-05-04",
-          "text": "At Louisiana's request, the U.S. Supreme Court issued its judgment in Louisiana v. Callais immediately, instead of after the usual waiting period, so the legislature could redistrict.",
+          "text": "At Louisiana's request, the U.S. Supreme Court issued its judgment in *Louisiana v. Callais* immediately, instead of after the usual waiting period, so the legislature could redistrict.",
           "sources": [
             {
               "title": "NCSL: Changing the Maps",
@@ -271,10 +271,10 @@
         },
         {
           "date": "2026-04-29",
-          "text": "The U.S. Supreme Court decided Louisiana v. Callais.",
+          "text": "The U.S. Supreme Court decided *Louisiana v. Callais*.",
           "sources": [
             {
-              "title": "U.S. Supreme Court: Louisiana v. Callais (Apr. 29, 2026)",
+              "title": "U.S. Supreme Court: *Louisiana v. Callais* (Apr. 29, 2026)",
               "url": "https://www.supremecourt.gov/opinions/25pdf/24-109_21o3.pdf"
             },
             {
@@ -290,7 +290,7 @@
           "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
         },
         {
-          "title": "U.S. Supreme Court: Louisiana v. Callais (Apr. 29, 2026)",
+          "title": "U.S. Supreme Court: *Louisiana v. Callais* (Apr. 29, 2026)",
           "url": "https://www.supremecourt.gov/opinions/25pdf/24-109_21o3.pdf"
         },
         {
@@ -909,11 +909,11 @@
       "state": "GA",
       "status": "noChange",
       "mapInEffect": "2023 map",
-      "summary": "Georgia's legislature enacted its current congressional map in December 2023 after a federal court found its 2021 map violated the Voting Rights Act. After Louisiana v. Callais, the governor called a special session to consider new maps for the 2028 elections, but the legislature declined to take up redistricting.",
+      "summary": "Georgia's legislature enacted its current congressional map in December 2023 after a federal court found its 2021 map violated the Voting Rights Act. After *Louisiana v. Callais*, the governor called a special session to consider new maps for the 2028 elections, but the legislature declined to take up redistricting.",
       "events": [
         {
           "date": "2026-08-25",
-          "text": "The U.S. Court of Appeals for the Eleventh Circuit vacated the rulings that had found the 2021 map violated the Voting Rights Act, citing Louisiana v. Callais.",
+          "text": "The U.S. Court of Appeals for the Eleventh Circuit vacated the rulings that had found the 2021 map violated the Voting Rights Act, citing *Louisiana v. Callais*.",
           "sources": [
             {
               "title": "All About Redistricting (Loyola Law School): Georgia",
@@ -1159,7 +1159,7 @@
         },
         {
           "date": "2025",
-          "text": "Two lawsuits challenging the congressional map were filed in Dane County Circuit Court: Bothfeld v. Wisconsin Elections Commission and Wisconsin Business Leaders for Democracy v. Wisconsin Elections Commission.",
+          "text": "Two lawsuits challenging the congressional map were filed in Dane County Circuit Court: *Bothfeld v. Wisconsin Elections Commission* and *Wisconsin Business Leaders for Democracy v. Wisconsin Elections Commission*.",
           "sources": [
             {
               "title": "All About Redistricting (Loyola Law School): Wisconsin",
