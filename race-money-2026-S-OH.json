@@ -1,0 +1,2544 @@
+{
+  "schemaVersion": 1,
+  "lastUpdated": "2026-12-29T22:45:40Z",
+  "cycle": 2026,
+  "race": {
+    "office": "S",
+    "state": "OH",
+    "district": null,
+    "title": "Ohio Senate (Special)"
+  },
+  "candidates": [
+    {
+      "fecId": "S6OH00163",
+      "name": "Sherrod Brown",
+      "fecName": "BROWN, SHERROD",
+      "party": "DEM",
+      "partyFull": "DEMOCRATIC PARTY"
+    },
+    {
+      "fecId": "S6OH00304",
+      "name": "Jon Husted",
+      "fecName": "HUSTED, JON",
+      "party": "REP",
+      "partyFull": "REPUBLICAN PARTY"
+    }
+  ],
+  "groups": [
+    {
+      "committeeId": "C00571703",
+      "fecName": "SLF PAC",
+      "committeeType": "O",
+      "committeeTypeFull": "Super PAC (Independent Expenditure-Only)",
+      "spending": {
+        "S6OH00163": {
+          "support": 0.0,
+          "oppose": 93326585.1
+        },
+        "S6OH00304": {
+          "support": 3317288.83,
+          "oppose": 0.0
+        }
+      },
+      "cycleReceipts": 602292331.21,
+      "largestContribution": {
+        "contributor": "MUSK, ELON",
+        "entityType": "IND",
+        "amount": 83000000.0,
+        "date": "2026-09-23",
+        "contributorCommitteeId": null
+      },
+      "firstFiled": "2015-01-20",
+      "organization": {
+        "designation": "Unauthorized",
+        "connectedOrganization": null,
+        "organizationType": null,
+        "state": "DC"
+      },
+      "topContributions": [
+        {
+          "id": "4110920261646177593",
+          "contributor": "MUSK, ELON",
+          "entityType": "IND",
+          "amount": 83000000.0,
+          "date": "2026-09-23",
+          "contributorCommitteeId": null,
+          "city": "AUSTIN",
+          "state": "TX",
+          "employer": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+          "occupation": "CEO",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159909645720"
+        },
+        {
+          "id": "4110920261646177565",
+          "contributor": "MUSK, ELON",
+          "entityType": "IND",
+          "amount": 75000000.0,
+          "date": "2026-09-09",
+          "contributorCommitteeId": null,
+          "city": "AUSTIN",
+          "state": "TX",
+          "employer": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+          "occupation": "CEO",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159909645711"
+        },
+        {
+          "id": "4110920261646177638",
+          "contributor": "ONE NATION",
+          "entityType": "ORG",
+          "amount": 62167000.0,
+          "date": "2026-09-30",
+          "contributorCommitteeId": null,
+          "city": "HAYMARKET",
+          "state": "VA",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159909645737"
+        },
+        {
+          "id": "4031220261421087799",
+          "contributor": "ONE NATION",
+          "entityType": "ORG",
+          "amount": 35270000.0,
+          "date": "2025-12-31",
+          "contributorCommitteeId": null,
+          "city": "HAYMARKET",
+          "state": "VA",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202602269837863815"
+        },
+        {
+          "id": "4070820261533602592",
+          "contributor": "ADELSON, MIRIAM",
+          "entityType": "IND",
+          "amount": 30000000.0,
+          "date": "2026-03-11",
+          "contributorCommitteeId": null,
+          "city": "LAS VEGAS",
+          "state": "NV",
+          "employer": "ADELSON DRUG CLINIC",
+          "occupation": "PHYSICIAN",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202606269874270076"
+        },
+        {
+          "id": "4072920261539334769",
+          "contributor": "ONE NATION",
+          "entityType": "ORG",
+          "amount": 24290000.0,
+          "date": "2026-06-30",
+          "contributorCommitteeId": null,
+          "city": "HAYMARKET",
+          "state": "VA",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875820138"
+        },
+        {
+          "id": "4070820261533602730",
+          "contributor": "ONE NATION",
+          "entityType": "ORG",
+          "amount": 11180000.0,
+          "date": "2026-03-31",
+          "contributorCommitteeId": null,
+          "city": "HAYMARKET",
+          "state": "VA",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202606269874270122"
+        },
+        {
+          "id": "4072920261539333919",
+          "contributor": "GRIFFIN, KENNETH C.",
+          "entityType": "IND",
+          "amount": 10000000.0,
+          "date": "2026-04-29",
+          "contributorCommitteeId": null,
+          "city": "MIAMI",
+          "state": "FL",
+          "employer": "CITADEL INVESTMENT GROUP",
+          "occupation": "CEO",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202607159875819853"
+        }
+      ],
+      "history": [
+        {
+          "cycle": 2026,
+          "receipts": 602292331.21,
+          "disbursements": 606225808.79,
+          "independentExpenditures": 352658784.83
+        },
+        {
+          "cycle": 2024,
+          "receipts": 298859706.6,
+          "disbursements": 296600299.09,
+          "independentExpenditures": 211093032.88
+        },
+        {
+          "cycle": 2022,
+          "receipts": 289568012.37,
+          "disbursements": 290911417.59,
+          "independentExpenditures": 246008451.3
+        },
+        {
+          "cycle": 2020,
+          "receipts": 475353506.74,
+          "disbursements": 476355109.34,
+          "independentExpenditures": 293723598.31
+        },
+        {
+          "cycle": 2018,
+          "receipts": 130711576.02,
+          "disbursements": 127295254.61,
+          "independentExpenditures": 95054969.19
+        },
+        {
+          "cycle": 2016,
+          "receipts": 116911967.51,
+          "disbursements": 114160011.99,
+          "independentExpenditures": 85994327.66
+        }
+      ],
+      "purchases": {
+        "total": 96643873.93,
+        "count": 116,
+        "firstDate": "2025-08-20",
+        "lastDate": "2026-11-03",
+        "purposes": [
+          {
+            "id": "MEDIA PLACEMENT",
+            "label": "MEDIA PLACEMENT",
+            "total": 89001107.26,
+            "count": 38
+          },
+          {
+            "id": "POSTAGE / PRINTING / PRODUCTION",
+            "label": "POSTAGE / PRINTING / PRODUCTION",
+            "total": 5953968.98,
+            "count": 22
+          },
+          {
+            "id": "ONLINE ADVERTISING",
+            "label": "ONLINE ADVERTISING",
+            "total": 779496.65,
+            "count": 8
+          },
+          {
+            "id": "TEXT MESSAGING",
+            "label": "TEXT MESSAGING",
+            "total": 397355.13,
+            "count": 29
+          },
+          {
+            "id": "MEDIA PRODUCTION",
+            "label": "MEDIA PRODUCTION",
+            "total": 278965.11,
+            "count": 14
+          },
+          {
+            "id": "PHONE CALLS",
+            "label": "PHONE CALLS",
+            "total": 225846.0,
+            "count": 3
+          },
+          {
+            "id": "WEB AD",
+            "label": "WEB AD",
+            "total": 5534.8,
+            "count": 1
+          },
+          {
+            "id": "ONLINE ADVERTISING / TEXT MESSAGING",
+            "label": "ONLINE ADVERTISING / TEXT MESSAGING",
+            "total": 1600.0,
+            "count": 1
+          }
+        ],
+        "otherPurposeCount": 0,
+        "payees": [
+          {
+            "id": "FLEXPOINT MEDIA",
+            "label": "FLEXPOINT MEDIA",
+            "total": 62872783.26,
+            "count": 22
+          },
+          {
+            "id": "GEN2 SOLUTIONS LLC",
+            "label": "GEN2 SOLUTIONS LLC",
+            "total": 24600000.0,
+            "count": 11
+          },
+          {
+            "id": "WHISTLESTOP STRATEGIES LLC",
+            "label": "WHISTLESTOP STRATEGIES LLC",
+            "total": 4162471.12,
+            "count": 8
+          },
+          {
+            "id": "AMERICAN MADE MEDIA CONSULTANTS LLC",
+            "label": "AMERICAN MADE MEDIA CONSULTANTS LLC",
+            "total": 1461249.55,
+            "count": 10
+          },
+          {
+            "id": "CAVALRY LLC",
+            "label": "CAVALRY LLC",
+            "total": 1205654.0,
+            "count": 5
+          }
+        ],
+        "otherPayeeCount": 7
+      }
+    },
+    {
+      "committeeId": "C00865444",
+      "fecName": "WINSENATE",
+      "committeeType": "O",
+      "committeeTypeFull": "Super PAC (Independent Expenditure-Only)",
+      "spending": {
+        "S6OH00163": {
+          "support": 9095168.8,
+          "oppose": 0.0
+        },
+        "S6OH00304": {
+          "support": 0.0,
+          "oppose": 78346324.03
+        }
+      },
+      "cycleReceipts": 285976310.35,
+      "largestContribution": {
+        "contributor": "SMP",
+        "entityType": "ORG",
+        "amount": 17000000.0,
+        "date": "2026-09-24",
+        "contributorCommitteeId": "C00484642"
+      },
+      "firstFiled": "2024-01-10",
+      "organization": {
+        "designation": "Unauthorized",
+        "connectedOrganization": "SMP",
+        "organizationType": null,
+        "state": "DC"
+      },
+      "topContributions": [
+        {
+          "id": "4111220261658021045",
+          "contributor": "SMP",
+          "entityType": "ORG",
+          "amount": 17000000.0,
+          "date": "2026-09-24",
+          "contributorCommitteeId": "C00484642",
+          "city": "WASHINGTON",
+          "state": "DC",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921417165"
+        },
+        {
+          "id": "4111220261658021041",
+          "contributor": "SMP",
+          "entityType": "ORG",
+          "amount": 16000000.0,
+          "date": "2026-09-11",
+          "contributorCommitteeId": "C00484642",
+          "city": "WASHINGTON",
+          "state": "DC",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921417164"
+        },
+        {
+          "id": "4111220261658021040",
+          "contributor": "SMP",
+          "entityType": "ORG",
+          "amount": 15000000.0,
+          "date": "2026-09-03",
+          "contributorCommitteeId": "C00484642",
+          "city": "WASHINGTON",
+          "state": "DC",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921417163"
+        },
+        {
+          "id": "4111220261658021043",
+          "contributor": "SMP",
+          "entityType": "ORG",
+          "amount": 13000000.0,
+          "date": "2026-09-18",
+          "contributorCommitteeId": "C00484642",
+          "city": "WASHINGTON",
+          "state": "DC",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921417164"
+        },
+        {
+          "id": "4111220261658021044",
+          "contributor": "SMP",
+          "entityType": "ORG",
+          "amount": 8000000.0,
+          "date": "2026-09-21",
+          "contributorCommitteeId": "C00484642",
+          "city": "WASHINGTON",
+          "state": "DC",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921417165"
+        },
+        {
+          "id": "4111220261658021046",
+          "contributor": "SMP",
+          "entityType": "ORG",
+          "amount": 7000000.0,
+          "date": "2026-09-25",
+          "contributorCommitteeId": "C00484642",
+          "city": "WASHINGTON",
+          "state": "DC",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921417165"
+        },
+        {
+          "id": "4092320261599354984",
+          "contributor": "SMP",
+          "entityType": "ORG",
+          "amount": 5250000.0,
+          "date": "2026-08-28",
+          "contributorCommitteeId": null,
+          "city": "WASHINGTON",
+          "state": "DC",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202609209908328660"
+        },
+        {
+          "id": "4111220261658021038",
+          "contributor": "SMP",
+          "entityType": "ORG",
+          "amount": 4000000.0,
+          "date": "2026-09-01",
+          "contributorCommitteeId": "C00484642",
+          "city": "WASHINGTON",
+          "state": "DC",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921417163"
+        }
+      ],
+      "history": [
+        {
+          "cycle": 2026,
+          "receipts": 285976310.35,
+          "disbursements": 285754693.96,
+          "independentExpenditures": 282293607.38
+        },
+        {
+          "cycle": 2024,
+          "receipts": 313145191.37,
+          "disbursements": 313119700.47,
+          "independentExpenditures": 311285589.2
+        }
+      ],
+      "purchases": {
+        "total": 87441492.83,
+        "count": 70,
+        "firstDate": "2026-08-31",
+        "lastDate": "2026-10-31",
+        "purposes": [
+          {
+            "id": "MEDIA BUY - ESTIMATE",
+            "label": "MEDIA BUY - ESTIMATE",
+            "total": 45411044.92,
+            "count": 11
+          },
+          {
+            "id": "DIGITAL MEDIA BUY - ESTIMATE",
+            "label": "DIGITAL MEDIA BUY - ESTIMATE",
+            "total": 41522599.57,
+            "count": 14
+          },
+          {
+            "id": "MEDIA PRODUCTION - ESTIMATE",
+            "label": "MEDIA PRODUCTION - ESTIMATE",
+            "total": 360773.34,
+            "count": 34
+          },
+          {
+            "id": "ONLINE CONTENT & PRODUCTION - ESTIMATE",
+            "label": "ONLINE CONTENT & PRODUCTION - ESTIMATE",
+            "total": 147075.0,
+            "count": 11
+          }
+        ],
+        "otherPurposeCount": 0,
+        "payees": [
+          {
+            "id": "WATERFRONT STRATEGIES",
+            "label": "WATERFRONT STRATEGIES",
+            "total": 45411044.92,
+            "count": 11
+          },
+          {
+            "id": "C PLUS K LLC",
+            "label": "C PLUS K LLC",
+            "total": 41753624.05,
+            "count": 34
+          },
+          {
+            "id": "SOCIAL CURRANT",
+            "label": "SOCIAL CURRANT",
+            "total": 147075.0,
+            "count": 11
+          },
+          {
+            "id": "DECLARATION MEDIA LLC",
+            "label": "DECLARATION MEDIA LLC",
+            "total": 74210.17,
+            "count": 9
+          },
+          {
+            "id": "LOWER COSTS NOW",
+            "label": "LOWER COSTS NOW",
+            "total": 44758.36,
+            "count": 2
+          }
+        ],
+        "otherPayeeCount": 1
+      }
+    },
+    {
+      "committeeId": "C00836221",
+      "fecName": "DEFEND AMERICAN JOBS",
+      "committeeType": "O",
+      "committeeTypeFull": "Super PAC (Independent Expenditure-Only)",
+      "spending": {
+        "S6OH00163": {
+          "support": 0.0,
+          "oppose": 19706265.13
+        },
+        "S6OH00304": {
+          "support": 36874167.46,
+          "oppose": 0.0
+        }
+      },
+      "cycleReceipts": 109794280.07,
+      "largestContribution": {
+        "contributor": "FAIRSHAKE",
+        "entityType": "PAC",
+        "amount": 15000000.0,
+        "date": "2026-09-23",
+        "contributorCommitteeId": "C00835959"
+      },
+      "firstFiled": "2023-03-29",
+      "organization": {
+        "designation": "Unauthorized",
+        "connectedOrganization": "FAIRSHAKE",
+        "organizationType": null,
+        "state": "VA"
+      },
+      "topContributions": [
+        {
+          "id": "4111320261681112778",
+          "contributor": "FAIRSHAKE",
+          "entityType": "PAC",
+          "amount": 15000000.0,
+          "date": "2026-09-23",
+          "contributorCommitteeId": "C00835959",
+          "city": "ST. PAUL",
+          "state": "MN",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209916435354"
+        },
+        {
+          "id": "4111320261681112777",
+          "contributor": "FAIRSHAKE",
+          "entityType": "PAC",
+          "amount": 9500000.0,
+          "date": "2026-09-15",
+          "contributorCommitteeId": "C00835959",
+          "city": "ST. PAUL",
+          "state": "MN",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209916435354"
+        },
+        {
+          "id": "4090820261595851478",
+          "contributor": "FAIRSHAKE",
+          "entityType": "PAC",
+          "amount": 9000000.0,
+          "date": "2026-07-13",
+          "contributorCommitteeId": "C00835959",
+          "city": "PALM CITY",
+          "state": "FL",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899679625"
+        },
+        {
+          "id": "4070820261533600672",
+          "contributor": "FAIRSHAKE",
+          "entityType": "PAC",
+          "amount": 9000000.0,
+          "date": "2026-05-04",
+          "contributorCommitteeId": "C00835959",
+          "city": "PALM CITY",
+          "state": "FL",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202606209870883715"
+        },
+        {
+          "id": "4060120261511947475",
+          "contributor": "FAIRSHAKE",
+          "entityType": "PAC",
+          "amount": 8000000.0,
+          "date": "2026-02-09",
+          "contributorCommitteeId": "C00835959",
+          "city": "PALM CITY",
+          "state": "FL",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202604209863250004"
+        },
+        {
+          "id": "4061020261521066274",
+          "contributor": "FAIRSHAKE",
+          "entityType": "PAC",
+          "amount": 7000000.0,
+          "date": "2026-04-13",
+          "contributorCommitteeId": "C00835959",
+          "city": "PALM CITY",
+          "state": "FL",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202605209870078092"
+        },
+        {
+          "id": "4070820261533600673",
+          "contributor": "FAIRSHAKE",
+          "entityType": "PAC",
+          "amount": 3000000.0,
+          "date": "2026-05-28",
+          "contributorCommitteeId": "C00835959",
+          "city": "PALM CITY",
+          "state": "FL",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202606209870883715"
+        },
+        {
+          "id": "4050220251188528041",
+          "contributor": "FAIRSHAKE",
+          "entityType": "PAC",
+          "amount": 1000000.0,
+          "date": "2025-01-16",
+          "contributorCommitteeId": "C00835959",
+          "city": "PALM CITY",
+          "state": "FL",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202505029758906446"
+        }
+      ],
+      "history": [
+        {
+          "cycle": 2026,
+          "receipts": 109794280.07,
+          "disbursements": 107261542.02,
+          "independentExpenditures": 104979537.99
+        },
+        {
+          "cycle": 2024,
+          "receipts": 60325000.01,
+          "disbursements": 59022671.4,
+          "independentExpenditures": 57809173.64
+        }
+      ],
+      "purchases": {
+        "total": 56580432.59,
+        "count": 22,
+        "firstDate": "2026-09-22",
+        "lastDate": "2026-10-26",
+        "purposes": [
+          {
+            "id": "IE-HUSTED, JON-MEDIA BUY",
+            "label": "IE-HUSTED, JON-MEDIA BUY",
+            "total": 27931569.82,
+            "count": 6
+          },
+          {
+            "id": "IE-BROWN, SHERROD-MEDIA BUY",
+            "label": "IE-BROWN, SHERROD-MEDIA BUY",
+            "total": 19664889.13,
+            "count": 4
+          },
+          {
+            "id": "IE-HUSTED,JON-MEDIA BUY",
+            "label": "IE-HUSTED,JON-MEDIA BUY",
+            "total": 5713491.28,
+            "count": 1
+          },
+          {
+            "id": "IE-HUSTED, JON-DIRECT MAIL",
+            "label": "IE-HUSTED, JON-DIRECT MAIL",
+            "total": 3173732.91,
+            "count": 4
+          },
+          {
+            "id": "IE-HUSTED, JON-MEDIA PRODUCTION",
+            "label": "IE-HUSTED, JON-MEDIA PRODUCTION",
+            "total": 55373.45,
+            "count": 4
+          },
+          {
+            "id": "IE-BROWN, SHERROD-MEDIA PRODUCTION",
+            "label": "IE-BROWN, SHERROD-MEDIA PRODUCTION",
+            "total": 41376.0,
+            "count": 3
+          }
+        ],
+        "otherPurposeCount": 0,
+        "payees": [
+          {
+            "id": "MAIN STREET MEDIA GROUP",
+            "label": "MAIN STREET MEDIA GROUP",
+            "total": 53309950.23,
+            "count": 11
+          },
+          {
+            "id": "RBC MEDIA LLC",
+            "label": "RBC MEDIA LLC",
+            "total": 3173732.91,
+            "count": 4
+          },
+          {
+            "id": "DOCKSIDE STRATEGIES LLC",
+            "label": "DOCKSIDE STRATEGIES LLC",
+            "total": 96749.45,
+            "count": 7
+          }
+        ],
+        "otherPayeeCount": 0
+      }
+    },
+    {
+      "committeeId": "C00960435",
+      "fecName": "NO GOING BACK PAC INC.",
+      "committeeType": "O",
+      "committeeTypeFull": "Super PAC (Independent Expenditure-Only)",
+      "spending": {
+        "S6OH00163": {
+          "support": 0.0,
+          "oppose": 21055571.25
+        },
+        "S6OH00304": {
+          "support": 7617467.5,
+          "oppose": 0.0
+        }
+      },
+      "cycleReceipts": 287991301.83,
+      "largestContribution": {
+        "contributor": "MAGA INC.",
+        "entityType": "PAC",
+        "amount": 50000000.0,
+        "date": "2026-09-14",
+        "contributorCommitteeId": "C00892471"
+      },
+      "firstFiled": "2026-09-01",
+      "organization": {
+        "designation": "Unauthorized",
+        "connectedOrganization": "NONE",
+        "organizationType": null,
+        "state": "MA"
+      },
+      "topContributions": [
+        {
+          "id": "4111220261657607678",
+          "contributor": "MAGA INC.",
+          "entityType": "PAC",
+          "amount": 50000000.0,
+          "date": "2026-09-14",
+          "contributorCommitteeId": "C00892471",
+          "city": "BEVERLY",
+          "state": "MA",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921431898"
+        },
+        {
+          "id": "4111220261657607677",
+          "contributor": "MAGA INC.",
+          "entityType": "PAC",
+          "amount": 50000000.0,
+          "date": "2026-09-01",
+          "contributorCommitteeId": "C00892471",
+          "city": "BEVERLY",
+          "state": "MA",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921431898"
+        },
+        {
+          "id": "4111220261657607680",
+          "contributor": "MAGA INC.",
+          "entityType": "PAC",
+          "amount": 25000000.0,
+          "date": "2026-09-28",
+          "contributorCommitteeId": "C00892471",
+          "city": "BEVERLY",
+          "state": "MA",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921431899"
+        },
+        {
+          "id": "4111220261657607679",
+          "contributor": "MAGA INC.",
+          "entityType": "PAC",
+          "amount": 25000000.0,
+          "date": "2026-09-24",
+          "contributorCommitteeId": "C00892471",
+          "city": "BEVERLY",
+          "state": "MA",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921431898"
+        },
+        {
+          "id": "4111220261657606731",
+          "contributor": "MAGA INC.",
+          "entityType": "PAC",
+          "amount": 25000000.0,
+          "date": "2026-10-13",
+          "contributorCommitteeId": "C00892471",
+          "city": "BEVERLY",
+          "state": "MA",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921437242"
+        },
+        {
+          "id": "4111220261657606730",
+          "contributor": "MAGA INC.",
+          "entityType": "PAC",
+          "amount": 25000000.0,
+          "date": "2026-10-05",
+          "contributorCommitteeId": "C00892471",
+          "city": "BEVERLY",
+          "state": "MA",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921437242"
+        },
+        {
+          "id": "4111220261657607676",
+          "contributor": "SECURING AMERICAN GREATNESS, INC.",
+          "entityType": "ORG",
+          "amount": 27722.22,
+          "date": "2026-09-30",
+          "contributorCommitteeId": null,
+          "city": "BEVERLY",
+          "state": "MA",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921431897"
+        },
+        {
+          "id": "4111220261657607675",
+          "contributor": "SECURING AMERICAN GREATNESS AGAIN, INC.",
+          "entityType": "ORG",
+          "amount": 27722.22,
+          "date": "2026-09-30",
+          "contributorCommitteeId": null,
+          "city": "BEVERLY",
+          "state": "MA",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921431897"
+        }
+      ],
+      "history": [
+        {
+          "cycle": 2026,
+          "receipts": 287991301.83,
+          "disbursements": 278812439.67,
+          "independentExpenditures": 273507359.53
+        }
+      ],
+      "purchases": {
+        "total": 28673038.75,
+        "count": 12,
+        "firstDate": "2026-09-10",
+        "lastDate": "2026-10-29",
+        "purposes": [
+          {
+            "id": "PLACED MEDIA: TV AND CONNECTED TV",
+            "label": "PLACED MEDIA: TV AND CONNECTED TV",
+            "total": 25102185.0,
+            "count": 8
+          },
+          {
+            "id": "DIRECT MAIL: PRINTING AND POSTAGE",
+            "label": "DIRECT MAIL: PRINTING AND POSTAGE",
+            "total": 2667853.75,
+            "count": 2
+          },
+          {
+            "id": "DIGITAL ADVERTISING",
+            "label": "DIGITAL ADVERTISING",
+            "total": 645000.0,
+            "count": 1
+          },
+          {
+            "id": "PLACED MEDIA: TV",
+            "label": "PLACED MEDIA: TV",
+            "total": 258000.0,
+            "count": 1
+          }
+        ],
+        "otherPurposeCount": 0,
+        "payees": [
+          {
+            "id": "DEL RAY MEDIA LLC",
+            "label": "DEL RAY MEDIA LLC",
+            "total": 26005185.0,
+            "count": 10
+          },
+          {
+            "id": "MINUTE MAIL CONSULTING GROUP LLC",
+            "label": "MINUTE MAIL CONSULTING GROUP LLC",
+            "total": 2667853.75,
+            "count": 2
+          }
+        ],
+        "otherPayeeCount": 0
+      }
+    },
+    {
+      "committeeId": "C00687103",
+      "fecName": "AMERICANS FOR PROSPERITY ACTION, INC. (AFP ACTION) DBA CVA ACTION AND DBA LIBRE ACTION",
+      "committeeType": "V",
+      "committeeTypeFull": "Hybrid PAC (with Non-Contribution Account) - Nonqualified",
+      "spending": {
+        "S6OH00163": {
+          "support": 0.0,
+          "oppose": 12696953.61
+        },
+        "S6OH00304": {
+          "support": 11246258.42,
+          "oppose": 0.0
+        }
+      },
+      "cycleReceipts": 119168055.97,
+      "largestContribution": {
+        "contributor": "KOCH INC.",
+        "entityType": "ORG",
+        "amount": 20000000.0,
+        "date": "2026-06-12",
+        "contributorCommitteeId": null
+      },
+      "firstFiled": "2018-09-10",
+      "organization": {
+        "designation": "Unauthorized",
+        "connectedOrganization": null,
+        "organizationType": null,
+        "state": "VA"
+      },
+      "topContributions": [
+        {
+          "id": "4081220261580766378",
+          "contributor": "KOCH INC.",
+          "entityType": "ORG",
+          "amount": 20000000.0,
+          "date": "2026-06-12",
+          "contributorCommitteeId": null,
+          "city": "WICHITA",
+          "state": "KS",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202607209894307477"
+        },
+        {
+          "id": "4063020261523235252",
+          "contributor": "STAND TOGETHER INC.",
+          "entityType": "ORG",
+          "amount": 18000000.0,
+          "date": "2026-05-27",
+          "contributorCommitteeId": null,
+          "city": "ARLINGTON",
+          "state": "VA",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202606209870940704"
+        },
+        {
+          "id": "4121420261733302076",
+          "contributor": "KOCH INC.",
+          "entityType": "ORG",
+          "amount": 10000000.0,
+          "date": "2026-09-14",
+          "contributorCommitteeId": null,
+          "city": "WICHITA",
+          "state": "KS",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610209921336641"
+        },
+        {
+          "id": "4021920261309490909",
+          "contributor": "KOCH INC",
+          "entityType": "ORG",
+          "amount": 10000000.0,
+          "date": "2025-12-01",
+          "contributorCommitteeId": null,
+          "city": "WICHITA",
+          "state": "KS",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202602199834783826"
+        },
+        {
+          "id": "4081820251218582918",
+          "contributor": "STAND TOGETHER CHAMBER OF COMMERCE INC",
+          "entityType": "ORG",
+          "amount": 6500000.0,
+          "date": "2025-06-26",
+          "contributorCommitteeId": null,
+          "city": "ARLINGTON",
+          "state": "VA",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202507319789344856"
+        },
+        {
+          "id": "4062220261521895101",
+          "contributor": "WALTON, S ROBSON",
+          "entityType": "IND",
+          "amount": 5000000.0,
+          "date": "2026-04-07",
+          "contributorCommitteeId": null,
+          "city": "BENTONVILLE",
+          "state": "AR",
+          "employer": "RETIRED",
+          "occupation": "RETIRED",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202605209870140370"
+        },
+        {
+          "id": "4062220261521895100",
+          "contributor": "WALTON, JIM C.",
+          "entityType": "IND",
+          "amount": 5000000.0,
+          "date": "2026-04-07",
+          "contributorCommitteeId": null,
+          "city": "BENTONVILLE",
+          "state": "AR",
+          "employer": "SELF-EMPLOYED",
+          "occupation": "PHILANTHROPIST",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202605209870140370"
+        },
+        {
+          "id": "4060220261512108686",
+          "contributor": "RESSLER, ANTHONY",
+          "entityType": "IND",
+          "amount": 2000000.0,
+          "date": "2026-03-17",
+          "contributorCommitteeId": null,
+          "city": "SHERMAN OAKS",
+          "state": "CA",
+          "employer": "ARES MANAGEMENT",
+          "occupation": "CO-FOUNDER DIR. AND EXEC. CHAIRMAN",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202604209866615258"
+        }
+      ],
+      "history": [
+        {
+          "cycle": 2026,
+          "receipts": 119168055.97,
+          "disbursements": 122409930.77,
+          "independentExpenditures": 104883563.39
+        },
+        {
+          "cycle": 2024,
+          "receipts": 181524519.83,
+          "disbursements": 178603914.54,
+          "independentExpenditures": 151773456.24
+        },
+        {
+          "cycle": 2022,
+          "receipts": 78515132.71,
+          "disbursements": 79816088.7,
+          "independentExpenditures": 69495634.52
+        },
+        {
+          "cycle": 2020,
+          "receipts": 60382094.68,
+          "disbursements": 60576641.48,
+          "independentExpenditures": 47633480.57
+        },
+        {
+          "cycle": 2018,
+          "receipts": 12609993.32,
+          "disbursements": 10074629.25,
+          "independentExpenditures": 6752043.27
+        }
+      ],
+      "purchases": {
+        "total": 23943212.03,
+        "count": 188,
+        "firstDate": "2026-03-16",
+        "lastDate": "2026-10-28",
+        "purposes": [
+          {
+            "id": "MEDIA PLACEMENT",
+            "label": "MEDIA PLACEMENT",
+            "total": 13511428.86,
+            "count": 25
+          },
+          {
+            "id": "MAILER POSTAGE",
+            "label": "MAILER POSTAGE",
+            "total": 6287328.66,
+            "count": 36
+          },
+          {
+            "id": "MAILER PRODUCTION",
+            "label": "MAILER PRODUCTION",
+            "total": 1943322.23,
+            "count": 36
+          },
+          {
+            "id": "CANVASSING",
+            "label": "CANVASSING",
+            "total": 1500000.0,
+            "count": 4
+          },
+          {
+            "id": "MEDIA PRODUCTION",
+            "label": "MEDIA PRODUCTION",
+            "total": 527004.75,
+            "count": 69
+          },
+          {
+            "id": "DOORHANGER PRODUCTION",
+            "label": "DOORHANGER PRODUCTION",
+            "total": 174127.53,
+            "count": 18
+          }
+        ],
+        "otherPurposeCount": 0,
+        "payees": [
+          {
+            "id": "IN PURSUIT OF LLC",
+            "label": "IN PURSUIT OF LLC",
+            "total": 13511428.86,
+            "count": 25
+          },
+          {
+            "id": "UNITED STATES POSTAL SERVICE",
+            "label": "UNITED STATES POSTAL SERVICE",
+            "total": 6287328.66,
+            "count": 36
+          },
+          {
+            "id": "PEOPLE WHO THINK",
+            "label": "PEOPLE WHO THINK",
+            "total": 2431282.76,
+            "count": 76
+          },
+          {
+            "id": "CAMPAIGN HQ",
+            "label": "CAMPAIGN HQ",
+            "total": 1500000.0,
+            "count": 4
+          },
+          {
+            "id": "TARGETED VICTORY LLC",
+            "label": "TARGETED VICTORY LLC",
+            "total": 172171.75,
+            "count": 44
+          }
+        ],
+        "otherPayeeCount": 1
+      }
+    },
+    {
+      "committeeId": "C00950006",
+      "fecName": "75 PAC",
+      "committeeType": "O",
+      "committeeTypeFull": "Super PAC (Independent Expenditure-Only)",
+      "spending": {
+        "S6OH00163": {
+          "support": 0.0,
+          "oppose": 14750599.6
+        },
+        "S6OH00304": {
+          "support": 0.0,
+          "oppose": 0.0
+        }
+      },
+      "cycleReceipts": 15313725.85,
+      "largestContribution": {
+        "contributor": "ROAD TO ZERO INC.",
+        "entityType": "ORG",
+        "amount": 5000000.0,
+        "date": "2026-09-08",
+        "contributorCommitteeId": null
+      },
+      "firstFiled": "2026-05-08",
+      "organization": {
+        "designation": "Unauthorized",
+        "connectedOrganization": "NONE",
+        "organizationType": null,
+        "state": "OH"
+      },
+      "topContributions": [
+        {
+          "id": "4110920261646178208",
+          "contributor": "ROAD TO ZERO INC.",
+          "entityType": "ORG",
+          "amount": 5000000.0,
+          "date": "2026-09-08",
+          "contributorCommitteeId": null,
+          "city": "ST. LOUIS",
+          "state": "MO",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159909635518"
+        },
+        {
+          "id": "4110920261646178207",
+          "contributor": "PRESERVING THE REPUBLIC'S PROMISE INC.",
+          "entityType": "ORG",
+          "amount": 1000000.0,
+          "date": "2026-08-28",
+          "contributorCommitteeId": null,
+          "city": "SAINT LOUIS",
+          "state": "MO",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159909635518"
+        }
+      ],
+      "history": [
+        {
+          "cycle": 2026,
+          "receipts": 15313725.85,
+          "disbursements": 15307380.92,
+          "independentExpenditures": 14750599.6
+        }
+      ],
+      "purchases": {
+        "total": 14750599.6,
+        "count": 8,
+        "firstDate": "2026-10-07",
+        "lastDate": "2026-10-28",
+        "purposes": [
+          {
+            "id": "MEDIA PLACEMENT",
+            "label": "MEDIA PLACEMENT",
+            "total": 14747849.6,
+            "count": 4
+          },
+          {
+            "id": "MEDIA PRODUCTION",
+            "label": "MEDIA PRODUCTION",
+            "total": 2750.0,
+            "count": 4
+          }
+        ],
+        "otherPurposeCount": 0,
+        "payees": [
+          {
+            "id": "FLEXPOINT MEDIA",
+            "label": "FLEXPOINT MEDIA",
+            "total": 14747849.6,
+            "count": 4
+          },
+          {
+            "id": "SOMETHING ELSE STRATEGIES",
+            "label": "SOMETHING ELSE STRATEGIES",
+            "total": 2750.0,
+            "count": 4
+          }
+        ],
+        "otherPayeeCount": 0
+      }
+    },
+    {
+      "committeeId": "C00666388",
+      "fecName": "DUTY AND COUNTRY",
+      "committeeType": "O",
+      "committeeTypeFull": "Super PAC (Independent Expenditure-Only)",
+      "spending": {
+        "S6OH00163": {
+          "support": 0.0,
+          "oppose": 0.0
+        },
+        "S6OH00304": {
+          "support": 0.0,
+          "oppose": 13914743.92
+        }
+      },
+      "cycleReceipts": 17753547.17,
+      "largestContribution": {
+        "contributor": "SABAN, HAIM",
+        "entityType": "IND",
+        "amount": 250000.0,
+        "date": "2026-09-18",
+        "contributorCommitteeId": null
+      },
+      "firstFiled": "2018-01-18",
+      "organization": {
+        "designation": "Unauthorized",
+        "connectedOrganization": "NONE",
+        "organizationType": null,
+        "state": "DC"
+      },
+      "topContributions": [
+        {
+          "id": "4110520261644682109",
+          "contributor": "SABAN, HAIM",
+          "entityType": "IND",
+          "amount": 250000.0,
+          "date": "2026-09-18",
+          "contributorCommitteeId": null,
+          "city": "LOS ANGELES",
+          "state": "CA",
+          "employer": "SABAN ENTERTAINMENT",
+          "occupation": "CEO",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159915630691"
+        },
+        {
+          "id": "4081420251217983561",
+          "contributor": "C PLUS K LLC",
+          "entityType": "ORG",
+          "amount": 1680.37,
+          "date": "2025-01-10",
+          "contributorCommitteeId": null,
+          "city": "WASHINGTON",
+          "state": "DC",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202507319789368736"
+        }
+      ],
+      "history": [
+        {
+          "cycle": 2026,
+          "receipts": 17753547.17,
+          "disbursements": 17742529.63,
+          "independentExpenditures": 17311460.52
+        },
+        {
+          "cycle": 2024,
+          "receipts": 4050244.32,
+          "disbursements": 4062669.69,
+          "independentExpenditures": 4032811.36
+        },
+        {
+          "cycle": 2022,
+          "receipts": 0,
+          "disbursements": 4040.77,
+          "independentExpenditures": 0.0
+        },
+        {
+          "cycle": 2020,
+          "receipts": 10159882.75,
+          "disbursements": 10149334.92,
+          "independentExpenditures": 6622925.49
+        },
+        {
+          "cycle": 2018,
+          "receipts": 2534004.8,
+          "disbursements": 2523067.47,
+          "independentExpenditures": 2291176.73
+        }
+      ],
+      "purchases": {
+        "total": 13914743.92,
+        "count": 8,
+        "firstDate": "2026-10-01",
+        "lastDate": "2026-10-13",
+        "purposes": [
+          {
+            "id": "MEDIA BUY - ESTIMATE",
+            "label": "MEDIA BUY - ESTIMATE",
+            "total": 10681075.82,
+            "count": 4
+          },
+          {
+            "id": "DIGITAL MEDIA BUY - ESTIMATE",
+            "label": "DIGITAL MEDIA BUY - ESTIMATE",
+            "total": 3202400.43,
+            "count": 1
+          },
+          {
+            "id": "MEDIA PRODUCTION - ESTIMATE",
+            "label": "MEDIA PRODUCTION - ESTIMATE",
+            "total": 31267.67,
+            "count": 3
+          }
+        ],
+        "otherPurposeCount": 0,
+        "payees": [
+          {
+            "id": "WATERFRONT STRATEGIES",
+            "label": "WATERFRONT STRATEGIES",
+            "total": 10681075.82,
+            "count": 4
+          },
+          {
+            "id": "C PLUS K LLC",
+            "label": "C PLUS K LLC",
+            "total": 3216238.1,
+            "count": 3
+          },
+          {
+            "id": "DECLARATION MEDIA LLC",
+            "label": "DECLARATION MEDIA LLC",
+            "total": 17430.0,
+            "count": 1
+          }
+        ],
+        "otherPayeeCount": 0
+      }
+    },
+    {
+      "committeeId": "C00961276",
+      "fecName": "LOWER COSTS NOW",
+      "committeeType": "O",
+      "committeeTypeFull": "Super PAC (Independent Expenditure-Only)",
+      "spending": {
+        "S6OH00163": {
+          "support": 1193725.05,
+          "oppose": 0.0
+        },
+        "S6OH00304": {
+          "support": 0.0,
+          "oppose": 9499906.83
+        }
+      },
+      "cycleReceipts": 81212594.39,
+      "largestContribution": {
+        "contributor": "SMP",
+        "entityType": "PAC",
+        "amount": 18000000.0,
+        "date": "2026-09-16",
+        "contributorCommitteeId": "C00484642"
+      },
+      "firstFiled": "2026-09-10",
+      "organization": {
+        "designation": "Unauthorized",
+        "connectedOrganization": "FF PAC",
+        "organizationType": null,
+        "state": "DC"
+      },
+      "topContributions": [
+        {
+          "id": "4110520261644650266",
+          "contributor": "SMP",
+          "entityType": "PAC",
+          "amount": 18000000.0,
+          "date": "2026-09-16",
+          "contributorCommitteeId": "C00484642",
+          "city": "WASHINGTON",
+          "state": "DC",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159915778959"
+        },
+        {
+          "id": "4110520261644650267",
+          "contributor": "FF PAC",
+          "entityType": "PAC",
+          "amount": 12000000.0,
+          "date": "2026-09-24",
+          "contributorCommitteeId": "C00669259",
+          "city": "WASHINGTON",
+          "state": "DC",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159915778960"
+        },
+        {
+          "id": "4110520261644650265",
+          "contributor": "SMP",
+          "entityType": "PAC",
+          "amount": 5000000.0,
+          "date": "2026-09-24",
+          "contributorCommitteeId": "C00484642",
+          "city": "WASHINGTON",
+          "state": "DC",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159915778959"
+        },
+        {
+          "id": "4110520261644650268",
+          "contributor": "FF PAC",
+          "entityType": "PAC",
+          "amount": 3000000.0,
+          "date": "2026-09-25",
+          "contributorCommitteeId": "C00669259",
+          "city": "WASHINGTON",
+          "state": "DC",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159915778960"
+        }
+      ],
+      "history": [
+        {
+          "cycle": 2026,
+          "receipts": 81212594.39,
+          "disbursements": 80998048.75,
+          "independentExpenditures": 76516757.72
+        }
+      ],
+      "purchases": {
+        "total": 10693631.88,
+        "count": 56,
+        "firstDate": "2026-09-29",
+        "lastDate": "2026-10-30",
+        "purposes": [
+          {
+            "id": "MEDIA BUY (ESTIMATE)",
+            "label": "MEDIA BUY (ESTIMATE)",
+            "total": 9576966.23,
+            "count": 19
+          },
+          {
+            "id": "AD PRODUCTION (ESTIMATE)",
+            "label": "AD PRODUCTION (ESTIMATE)",
+            "total": 1116665.65,
+            "count": 37
+          }
+        ],
+        "otherPurposeCount": 0,
+        "payees": [
+          {
+            "id": "WATERFRONT STRATEGIES",
+            "label": "WATERFRONT STRATEGIES",
+            "total": 7789818.78,
+            "count": 15
+          },
+          {
+            "id": "EVOLVE CAMPAIGNS, LLC",
+            "label": "EVOLVE CAMPAIGNS, LLC",
+            "total": 1894948.45,
+            "count": 6
+          },
+          {
+            "id": "ECHO NETWORKS LLC",
+            "label": "ECHO NETWORKS LLC",
+            "total": 340000.0,
+            "count": 12
+          },
+          {
+            "id": "SKDKNICKERBOCKER",
+            "label": "SKDKNICKERBOCKER",
+            "total": 298221.92,
+            "count": 4
+          },
+          {
+            "id": "MVAR MEDIA LLC",
+            "label": "MVAR MEDIA LLC",
+            "total": 148955.64,
+            "count": 4
+          }
+        ],
+        "otherPayeeCount": 7
+      }
+    },
+    {
+      "committeeId": "C00879510",
+      "fecName": "AMERICA PAC",
+      "committeeType": "O",
+      "committeeTypeFull": "Super PAC (Independent Expenditure-Only)",
+      "spending": {
+        "S6OH00163": {
+          "support": 0.0,
+          "oppose": 6863590.75
+        },
+        "S6OH00304": {
+          "support": 2860620.3,
+          "oppose": 0.0
+        }
+      },
+      "cycleReceipts": 259340496.22,
+      "largestContribution": {
+        "contributor": "MUSK, ELON",
+        "entityType": "IND",
+        "amount": 15500000.0,
+        "date": "2026-08-21",
+        "contributorCommitteeId": null
+      },
+      "firstFiled": "2024-05-22",
+      "organization": {
+        "designation": "Unauthorized",
+        "connectedOrganization": "NONE",
+        "organizationType": null,
+        "state": "TX"
+      },
+      "topContributions": [
+        {
+          "id": "4110920261646166887",
+          "contributor": "MUSK, ELON",
+          "entityType": "IND",
+          "amount": 15500000.0,
+          "date": "2026-08-21",
+          "contributorCommitteeId": null,
+          "city": "AUSTIN",
+          "state": "TX",
+          "employer": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+          "occupation": "CEO",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159914494635"
+        },
+        {
+          "id": "4110920261646166890",
+          "contributor": "MUSK, ELON",
+          "entityType": "IND",
+          "amount": 15000000.0,
+          "date": "2026-09-21",
+          "contributorCommitteeId": null,
+          "city": "AUSTIN",
+          "state": "TX",
+          "employer": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+          "occupation": "CEO",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159914494636"
+        },
+        {
+          "id": "4110920261646166891",
+          "contributor": "MUSK, ELON",
+          "entityType": "IND",
+          "amount": 13900000.0,
+          "date": "2026-09-28",
+          "contributorCommitteeId": null,
+          "city": "AUSTIN",
+          "state": "TX",
+          "employer": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+          "occupation": "CEO",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159914494636"
+        },
+        {
+          "id": "4110920261646166888",
+          "contributor": "MUSK, ELON",
+          "entityType": "IND",
+          "amount": 13400000.0,
+          "date": "2026-08-27",
+          "contributorCommitteeId": null,
+          "city": "AUSTIN",
+          "state": "TX",
+          "employer": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+          "occupation": "CEO",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159914494635"
+        },
+        {
+          "id": "4110920261646166889",
+          "contributor": "MUSK, ELON",
+          "entityType": "IND",
+          "amount": 11600000.0,
+          "date": "2026-09-04",
+          "contributorCommitteeId": null,
+          "city": "AUSTIN",
+          "state": "TX",
+          "employer": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+          "occupation": "CEO",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159914494635"
+        },
+        {
+          "id": "4110920261646166885",
+          "contributor": "MUSK, ELON",
+          "entityType": "IND",
+          "amount": 7000000.0,
+          "date": "2026-08-07",
+          "contributorCommitteeId": null,
+          "city": "AUSTIN",
+          "state": "TX",
+          "employer": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+          "occupation": "CEO",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159914494634"
+        },
+        {
+          "id": "4081820251218491751",
+          "contributor": "MUSK, ELON",
+          "entityType": "IND",
+          "amount": 5500000.0,
+          "date": "2025-03-19",
+          "contributorCommitteeId": null,
+          "city": "AUSTIN",
+          "state": "TX",
+          "employer": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+          "occupation": "CEO",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202507319779662947"
+        },
+        {
+          "id": "4110920261646166886",
+          "contributor": "MUSK, ELON",
+          "entityType": "IND",
+          "amount": 4400000.0,
+          "date": "2026-08-14",
+          "contributorCommitteeId": null,
+          "city": "AUSTIN",
+          "state": "TX",
+          "employer": "SPACE EXPLORATION TECHNOLOGIES CORP.",
+          "occupation": "CEO",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159914494634"
+        }
+      ],
+      "history": [
+        {
+          "cycle": 2026,
+          "receipts": 259340496.22,
+          "disbursements": 258986702.21,
+          "independentExpenditures": 86818998.6
+        },
+        {
+          "cycle": 2024,
+          "receipts": 263494648.67,
+          "disbursements": 261272000.28,
+          "independentExpenditures": 173734996.5
+        }
+      ],
+      "purchases": {
+        "total": 9724211.05,
+        "count": 186,
+        "firstDate": "2026-09-01",
+        "lastDate": "2026-11-01",
+        "purposes": [
+          {
+            "id": "DIGITAL MEDIA",
+            "label": "DIGITAL MEDIA",
+            "total": 3869699.85,
+            "count": 13
+          },
+          {
+            "id": "PRINTING/POSTAGE",
+            "label": "PRINTING/POSTAGE",
+            "total": 3651009.33,
+            "count": 58
+          },
+          {
+            "id": "MESSAGE PHONE CALLS",
+            "label": "MESSAGE PHONE CALLS",
+            "total": 1203552.8,
+            "count": 58
+          },
+          {
+            "id": "TEXTING SERVICE",
+            "label": "TEXTING SERVICE",
+            "total": 687663.32,
+            "count": 30
+          },
+          {
+            "id": "PRINTING",
+            "label": "PRINTING",
+            "total": 312285.75,
+            "count": 27
+          }
+        ],
+        "otherPurposeCount": 0,
+        "payees": [
+          {
+            "id": "IMGE LLC",
+            "label": "IMGE LLC",
+            "total": 4349363.17,
+            "count": 39
+          },
+          {
+            "id": "RED ZONE STRATEGIC LLC",
+            "label": "RED ZONE STRATEGIC LLC",
+            "total": 3963295.08,
+            "count": 85
+          },
+          {
+            "id": "CONNECTION STRATEGY LLC",
+            "label": "CONNECTION STRATEGY LLC",
+            "total": 1203552.8,
+            "count": 58
+          },
+          {
+            "id": "FULL REACH MEDIA GROUP LLC",
+            "label": "FULL REACH MEDIA GROUP LLC",
+            "total": 208000.0,
+            "count": 4
+          }
+        ],
+        "otherPayeeCount": 0
+      }
+    },
+    {
+      "committeeId": "C00912865",
+      "fecName": "OHIO FLYER PAC",
+      "committeeType": "O",
+      "committeeTypeFull": "Super PAC (Independent Expenditure-Only)",
+      "spending": {
+        "S6OH00163": {
+          "support": 0.0,
+          "oppose": 7994796.95
+        },
+        "S6OH00304": {
+          "support": 1525315.94,
+          "oppose": 0.0
+        }
+      },
+      "cycleReceipts": 10374246.16,
+      "largestContribution": {
+        "contributor": "PRESERVING THE REPUBLIC'S PROMISE",
+        "entityType": "COM",
+        "amount": 2000000.0,
+        "date": "2026-09-01",
+        "contributorCommitteeId": null
+      },
+      "firstFiled": "2025-07-21",
+      "organization": {
+        "designation": "Unauthorized",
+        "connectedOrganization": "TEAM HUSTED",
+        "organizationType": null,
+        "state": "VA"
+      },
+      "topContributions": [
+        {
+          "id": "4111020261657322375",
+          "contributor": "PRESERVING THE REPUBLIC'S PROMISE",
+          "entityType": "COM",
+          "amount": 2000000.0,
+          "date": "2026-09-01",
+          "contributorCommitteeId": null,
+          "city": "SAINT LOUIS",
+          "state": "MO",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159908879021"
+        },
+        {
+          "id": "4060220261512131400",
+          "contributor": "A PUBLIC VOCIE, INC.",
+          "entityType": "ORG",
+          "amount": 1000000.0,
+          "date": "2026-04-09",
+          "contributorCommitteeId": null,
+          "city": "WEST CHESTER",
+          "state": "OH",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202604219866634316"
+        },
+        {
+          "id": "4111020261657322370",
+          "contributor": "NAVARRO, BEN",
+          "entityType": "IND",
+          "amount": 500000.0,
+          "date": "2026-08-13",
+          "contributorCommitteeId": null,
+          "city": "CHARLESTON",
+          "state": "SC",
+          "employer": "BEEMOK",
+          "occupation": "FOUNDER AND CEO",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159908879019"
+        },
+        {
+          "id": "4100620261600765439",
+          "contributor": "TEAM HUSTED",
+          "entityType": "PAC",
+          "amount": 353433.89,
+          "date": "2026-06-09",
+          "contributorCommitteeId": "C00896928",
+          "city": "COLUMBUS",
+          "state": "OH",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610059908531441"
+        },
+        {
+          "id": "4111020261657322365",
+          "contributor": "CONNOR, LAWRENCE S",
+          "entityType": "IND",
+          "amount": 250000.0,
+          "date": "2026-09-14",
+          "contributorCommitteeId": null,
+          "city": "MIAMISBURG",
+          "state": "OH",
+          "employer": "REAL ESTATE",
+          "occupation": "THE CONNOR GROUP",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159908879018"
+        },
+        {
+          "id": "4100620261600765404",
+          "contributor": "COLLERAN, BRIAN",
+          "entityType": "IND",
+          "amount": 250000.0,
+          "date": "2026-05-26",
+          "contributorCommitteeId": null,
+          "city": "NORTH OLMSTED",
+          "state": "OH",
+          "employer": "FOUNDATIONS HEALTH SOLUTIONS",
+          "occupation": "CEO",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610059908531428"
+        },
+        {
+          "id": "4030420261386106927",
+          "contributor": "CONNOR, LAWRENCE S",
+          "entityType": "IND",
+          "amount": 250000.0,
+          "date": "2025-08-20",
+          "contributorCommitteeId": null,
+          "city": "MIAMISBURG",
+          "state": "OH",
+          "employer": "REAL ESTATE",
+          "occupation": "THE CONNOR GROUP",
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202601309795171024"
+        },
+        {
+          "id": "4100620261600765403",
+          "contributor": "CHEVRON CORPORATION",
+          "entityType": "ORG",
+          "amount": 200000.0,
+          "date": "2026-06-01",
+          "contributorCommitteeId": null,
+          "city": "SAN RAMON",
+          "state": "CA",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610059908531428"
+        }
+      ],
+      "history": [
+        {
+          "cycle": 2026,
+          "receipts": 10374246.16,
+          "disbursements": 10332408.97,
+          "independentExpenditures": 9520112.89
+        }
+      ],
+      "purchases": {
+        "total": 9520112.89,
+        "count": 21,
+        "firstDate": "2026-04-19",
+        "lastDate": "2026-11-02",
+        "purposes": [
+          {
+            "id": "DIRECT MAIL",
+            "label": "DIRECT MAIL",
+            "total": 2744570.02,
+            "count": 2
+          },
+          {
+            "id": "TV ADVERTISING",
+            "label": "TV ADVERTISING",
+            "total": 1662076.42,
+            "count": 4
+          },
+          {
+            "id": "TV & STREAMIING ADVERTISING",
+            "label": "TV & STREAMIING ADVERTISING",
+            "total": 1074900.0,
+            "count": 1
+          },
+          {
+            "id": "TV AND INTERNET ADVERTISING (ALSO SUPPORTS JON HUSTED)",
+            "label": "TV AND INTERNET ADVERTISING (ALSO SUPPORTS JON HUSTED)",
+            "total": 967466.0,
+            "count": 2
+          },
+          {
+            "id": "DIRECT MAIL (ALSO OPPOSES SHERROD BROWN)",
+            "label": "DIRECT MAIL (ALSO OPPOSES SHERROD BROWN)",
+            "total": 862694.66,
+            "count": 2
+          },
+          {
+            "id": "DIGITAL ADVERTSIING",
+            "label": "DIGITAL ADVERTSIING",
+            "total": 710693.0,
+            "count": 1
+          },
+          {
+            "id": "STREAMING ADVERTISING",
+            "label": "STREAMING ADVERTISING",
+            "total": 496193.0,
+            "count": 1
+          },
+          {
+            "id": "DIGITAL ADVERTISING",
+            "label": "DIGITAL ADVERTISING",
+            "total": 383117.0,
+            "count": 1
+          },
+          {
+            "id": "TV AND INTERNET ADVERTISING",
+            "label": "TV AND INTERNET ADVERTISING",
+            "total": 313002.0,
+            "count": 1
+          },
+          {
+            "id": "TEXTING",
+            "label": "TEXTING",
+            "total": 96494.16,
+            "count": 1
+          }
+        ],
+        "otherPurposeCount": 4,
+        "payees": [
+          {
+            "id": "STRATEGIC MEDIA PLACEMENT INC.",
+            "label": "STRATEGIC MEDIA PLACEMENT INC.",
+            "total": 5283703.0,
+            "count": 10
+          },
+          {
+            "id": "MINUTE MAIL CONSULTING GROUP LLC",
+            "label": "MINUTE MAIL CONSULTING GROUP LLC",
+            "total": 2490065.74,
+            "count": 1
+          },
+          {
+            "id": "MAJORITY STRATEGIES",
+            "label": "MAJORITY STRATEGIES",
+            "total": 1537437.52,
+            "count": 5
+          },
+          {
+            "id": "THE STRATEGY GROUP FOR MEDIA INC",
+            "label": "THE STRATEGY GROUP FOR MEDIA INC",
+            "total": 183906.63,
+            "count": 4
+          },
+          {
+            "id": "HUNTINGTON BILLBOARDS",
+            "label": "HUNTINGTON BILLBOARDS",
+            "total": 25000.0,
+            "count": 1
+          }
+        ],
+        "otherPayeeCount": 0
+      }
+    },
+    {
+      "committeeId": "C00911610",
+      "fecName": "DIGITAL FREEDOM FUND",
+      "committeeType": "O",
+      "committeeTypeFull": "Super PAC (Independent Expenditure-Only)",
+      "spending": {
+        "S6OH00163": {
+          "support": 0.0,
+          "oppose": 4326225.92
+        },
+        "S6OH00304": {
+          "support": 3143085.2,
+          "oppose": 0.0
+        }
+      },
+      "cycleReceipts": 34931954.81,
+      "largestContribution": {
+        "contributor": "WINKLEVOSS CAPITAL FUND, LLC",
+        "entityType": "ORG",
+        "amount": 19636543.8,
+        "date": "2025-08-19",
+        "contributorCommitteeId": null
+      },
+      "firstFiled": "2025-07-11",
+      "organization": {
+        "designation": "Unauthorized",
+        "connectedOrganization": "NONE",
+        "organizationType": null,
+        "state": "MA"
+      },
+      "topContributions": [
+        {
+          "id": "4030420261386079128",
+          "contributor": "WINKLEVOSS CAPITAL FUND, LLC",
+          "entityType": "ORG",
+          "amount": 19636543.8,
+          "date": "2025-08-19",
+          "contributorCommitteeId": null,
+          "city": "WILMINGTON",
+          "state": "DE",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202601309794556522"
+        },
+        {
+          "id": "4110920261646177272",
+          "contributor": "GEMINI TRUST COMPANY",
+          "entityType": "ORG",
+          "amount": 2364356.4,
+          "date": "2026-09-20",
+          "contributorCommitteeId": null,
+          "city": "NEW YORK",
+          "state": "NY",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159909647696"
+        },
+        {
+          "id": "4110920261646177274",
+          "contributor": "GEMINI TRUST COMPANY",
+          "entityType": "ORG",
+          "amount": 1826001.97,
+          "date": "2026-09-20",
+          "contributorCommitteeId": null,
+          "city": "NEW YORK",
+          "state": "NY",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159909647697"
+        },
+        {
+          "id": "4110920261646177275",
+          "contributor": "GEMINI TRUST COMPANY",
+          "entityType": "ORG",
+          "amount": 1655049.48,
+          "date": "2026-09-20",
+          "contributorCommitteeId": null,
+          "city": "NEW YORK",
+          "state": "NY",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159909647697"
+        },
+        {
+          "id": "4110920261646177271",
+          "contributor": "GEMINI TRUST COMPANY",
+          "entityType": "ORG",
+          "amount": 1611000.0,
+          "date": "2026-09-18",
+          "contributorCommitteeId": null,
+          "city": "NEW YORK",
+          "state": "NY",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159909647696"
+        },
+        {
+          "id": "4030420261386079129",
+          "contributor": "WINKLEVOSS CAPITAL FUND, LLC",
+          "entityType": "ORG",
+          "amount": 1600316.48,
+          "date": "2025-08-20",
+          "contributorCommitteeId": null,
+          "city": "WILMINGTON",
+          "state": "DE",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202601309794556523"
+        },
+        {
+          "id": "4110920261646177273",
+          "contributor": "GEMINI TRUST COMPANY",
+          "entityType": "ORG",
+          "amount": 1517980.49,
+          "date": "2026-09-20",
+          "contributorCommitteeId": null,
+          "city": "NEW YORK",
+          "state": "NY",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610159909647696"
+        },
+        {
+          "id": "4030420261386079126",
+          "contributor": "PAYWARD INC",
+          "entityType": "ORG",
+          "amount": 1000000.0,
+          "date": "2025-10-10",
+          "contributorCommitteeId": null,
+          "city": "CHEYENNE",
+          "state": "WY",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202601309794556522"
+        }
+      ],
+      "history": [
+        {
+          "cycle": 2026,
+          "receipts": 34931954.81,
+          "disbursements": 34041500.08,
+          "independentExpenditures": 9034167.26
+        }
+      ],
+      "purchases": {
+        "total": 7469311.12,
+        "count": 16,
+        "firstDate": "2026-09-28",
+        "lastDate": "2026-10-31",
+        "purposes": [
+          {
+            "id": "DIRECT MAIL: PRINTING AND POSTAGE",
+            "label": "DIRECT MAIL: PRINTING AND POSTAGE",
+            "total": 6974624.76,
+            "count": 8
+          },
+          {
+            "id": "TEXT MESSAGES",
+            "label": "TEXT MESSAGES",
+            "total": 494686.36,
+            "count": 8
+          }
+        ],
+        "otherPurposeCount": 0,
+        "payees": [
+          {
+            "id": "MINUTE MAIL CONSULTING GROUP LLC",
+            "label": "MINUTE MAIL CONSULTING GROUP LLC",
+            "total": 7469311.12,
+            "count": 16
+          }
+        ],
+        "otherPayeeCount": 0
+      }
+    },
+    {
+      "committeeId": "C00764233",
+      "fecName": "DEFEND THE VOTE",
+      "committeeType": "W",
+      "committeeTypeFull": "Hybrid PAC (with Non-Contribution Account) - Qualified",
+      "spending": {
+        "S6OH00163": {
+          "support": 0.0,
+          "oppose": 0.0
+        },
+        "S6OH00304": {
+          "support": 0.0,
+          "oppose": 7055990.46
+        }
+      },
+      "cycleReceipts": 18049360.53,
+      "largestContribution": {
+        "contributor": "SMP",
+        "entityType": "ORG",
+        "amount": 7060000.0,
+        "date": "2026-09-30",
+        "contributorCommitteeId": null
+      },
+      "firstFiled": "2020-12-07",
+      "organization": {
+        "designation": "Unauthorized",
+        "connectedOrganization": "DEFEND THE VOTE LEADERSHIP FUND",
+        "organizationType": null,
+        "state": "DC"
+      },
+      "topContributions": [
+        {
+          "id": "4102220261614807528",
+          "contributor": "SMP",
+          "entityType": "ORG",
+          "amount": 7060000.0,
+          "date": "2026-09-30",
+          "contributorCommitteeId": null,
+          "city": "WASHINGTON",
+          "state": "DC",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610199916204514"
+        },
+        {
+          "id": "4102220261614807525",
+          "contributor": "SMP",
+          "entityType": "ORG",
+          "amount": 1710000.0,
+          "date": "2026-09-14",
+          "contributorCommitteeId": null,
+          "city": "WASHINGTON",
+          "state": "DC",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610199916204513"
+        },
+        {
+          "id": "4102220261614807527",
+          "contributor": "SMP",
+          "entityType": "ORG",
+          "amount": 1650000.0,
+          "date": "2026-09-21",
+          "contributorCommitteeId": null,
+          "city": "WASHINGTON",
+          "state": "DC",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610199916204514"
+        },
+        {
+          "id": "4102220261614807526",
+          "contributor": "SMP",
+          "entityType": "ORG",
+          "amount": 1250000.0,
+          "date": "2026-09-15",
+          "contributorCommitteeId": null,
+          "city": "WASHINGTON",
+          "state": "DC",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610199916204513"
+        },
+        {
+          "id": "4092120261599146734",
+          "contributor": "DEFEND THE VOTE ACTION FUND",
+          "entityType": "ORG",
+          "amount": 525000.0,
+          "date": "2026-08-05",
+          "contributorCommitteeId": null,
+          "city": "POTOMAC",
+          "state": "MD",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202609189904363074"
+        },
+        {
+          "id": "4102220261614807524",
+          "contributor": "DEFEND THE VOTE ACTION FUND",
+          "entityType": "ORG",
+          "amount": 100000.0,
+          "date": "2026-09-03",
+          "contributorCommitteeId": null,
+          "city": "POTOMAC",
+          "state": "MD",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202610199916204513"
+        },
+        {
+          "id": "4090820261595894448",
+          "contributor": "DEFEND THE VOTE ACTION FUND",
+          "entityType": "ORG",
+          "amount": 90000.0,
+          "date": "2026-07-17",
+          "contributorCommitteeId": null,
+          "city": "POTOMAC",
+          "state": "MD",
+          "employer": null,
+          "occupation": null,
+          "filingURL": "https://docquery.fec.gov/cgi-bin/fecimg/?202608209899779325"
+        }
+      ],
+      "history": [
+        {
+          "cycle": 2026,
+          "receipts": 18049360.53,
+          "disbursements": 18070679.47,
+          "independentExpenditures": 12264638.34
+        },
+        {
+          "cycle": 2024,
+          "receipts": 6879278.55,
+          "disbursements": 6805974.88,
+          "independentExpenditures": 102500.0
+        },
+        {
+          "cycle": 2022,
+          "receipts": 2137954.22,
+          "disbursements": 2123813.45,
+          "independentExpenditures": 240000.0
+        },
+        {
+          "cycle": 2020,
+          "receipts": 2011.0,
+          "disbursements": 1912.07,
+          "independentExpenditures": 0.0
+        }
+      ],
+      "purchases": {
+        "total": 7055990.46,
+        "count": 2,
+        "firstDate": "2026-10-01",
+        "lastDate": "2026-10-01",
+        "purposes": [
+          {
+            "id": "TELEVISION ADVERTISEMENT",
+            "label": "TELEVISION ADVERTISEMENT",
+            "total": 7047241.09,
+            "count": 1
+          },
+          {
+            "id": "AD PRODUCTION",
+            "label": "AD PRODUCTION",
+            "total": 8749.37,
+            "count": 1
+          }
+        ],
+        "otherPurposeCount": 0,
+        "payees": [
+          {
+            "id": "WATERFRONT STRATEGIES INC.",
+            "label": "WATERFRONT STRATEGIES INC.",
+            "total": 7047241.09,
+            "count": 1
+          },
+          {
+            "id": "DECLARATION MEDIA LLC",
+            "label": "DECLARATION MEDIA LLC",
+            "total": 8749.37,
+            "count": 1
+          }
+        ],
+        "otherPayeeCount": 0
+      }
+    }
+  ],
+  "other": {
+    "groupCount": 74,
+    "spending": {
+      "S6OH00163": {
+        "support": 15589328.46,
+        "oppose": 7559408.23
+      },
+      "S6OH00304": {
+        "support": 5881439.47,
+        "oppose": 20213609.38
+      }
+    }
+  },
+  "totals": {
+    "allGroups": 415654436.59,
+    "groupCount": 86
+  },
+  "checks": {
+    "tolerance": 0.05,
+    "mismatches": [
+      "C00571703",
+      "C00865444",
+      "C00836221",
+      "C00687103",
+      "C00950006",
+      "C00666388",
+      "C00961276",
+      "C00879510",
+      "C00912865",
+      "C00911610",
+      "C00764233"
+    ],
+    "committees": [
+      {
+        "committeeId": "C00571703",
+        "processed": 42560047.95,
+        "itemized24And48Hour": 96643873.93,
+        "difference": 0.5596,
+        "basis": {
+          "S6OH00163.oppose": "24/48-hour reports",
+          "S6OH00304.support": "24/48-hour reports"
+        }
+      },
+      {
+        "committeeId": "C00865444",
+        "processed": 26723255.28,
+        "itemized24And48Hour": 87441492.83,
+        "difference": 0.6944,
+        "basis": {
+          "S6OH00163.support": "24/48-hour reports",
+          "S6OH00304.oppose": "24/48-hour reports"
+        }
+      },
+      {
+        "committeeId": "C00836221",
+        "processed": 24339162.68,
+        "itemized24And48Hour": 56580432.59,
+        "difference": 0.5698,
+        "basis": {
+          "S6OH00163.oppose": "24/48-hour reports",
+          "S6OH00304.support": "24/48-hour reports"
+        }
+      },
+      {
+        "committeeId": "C00960435",
+        "processed": 27770038.75,
+        "itemized24And48Hour": 28673038.75,
+        "difference": 0.0315,
+        "basis": {
+          "S6OH00163.oppose": "24/48-hour reports",
+          "S6OH00304.support": "processed"
+        }
+      },
+      {
+        "committeeId": "C00687103",
+        "processed": 11986724.71,
+        "itemized24And48Hour": 23943212.03,
+        "difference": 0.4994,
+        "basis": {
+          "S6OH00163.oppose": "24/48-hour reports",
+          "S6OH00304.support": "24/48-hour reports"
+        }
+      },
+      {
+        "committeeId": "C00950006",
+        "processed": 0.0,
+        "itemized24And48Hour": 14750599.6,
+        "difference": 1.0,
+        "basis": {
+          "S6OH00163.oppose": "24/48-hour reports"
+        }
+      },
+      {
+        "committeeId": "C00666388",
+        "processed": 0.0,
+        "itemized24And48Hour": 13914743.92,
+        "difference": 1.0,
+        "basis": {
+          "S6OH00304.oppose": "24/48-hour reports"
+        }
+      },
+      {
+        "committeeId": "C00961276",
+        "processed": 1469070.13,
+        "itemized24And48Hour": 10693631.88,
+        "difference": 0.8626,
+        "basis": {
+          "S6OH00163.support": "24/48-hour reports",
+          "S6OH00304.oppose": "24/48-hour reports"
+        }
+      },
+      {
+        "committeeId": "C00879510",
+        "processed": 3958797.92,
+        "itemized24And48Hour": 9724211.05,
+        "difference": 0.5929,
+        "basis": {
+          "S6OH00163.oppose": "24/48-hour reports",
+          "S6OH00304.support": "24/48-hour reports"
+        }
+      },
+      {
+        "committeeId": "C00912865",
+        "processed": 4637418.27,
+        "itemized24And48Hour": 9520112.89,
+        "difference": 0.5129,
+        "basis": {
+          "S6OH00163.oppose": "24/48-hour reports",
+          "S6OH00304.support": "24/48-hour reports"
+        }
+      },
+      {
+        "committeeId": "C00911610",
+        "processed": 2970198.67,
+        "itemized24And48Hour": 7469311.12,
+        "difference": 0.6023,
+        "basis": {
+          "S6OH00163.oppose": "24/48-hour reports",
+          "S6OH00304.support": "24/48-hour reports"
+        }
+      },
+      {
+        "committeeId": "C00764233",
+        "processed": 0.0,
+        "itemized24And48Hour": 7055990.46,
+        "difference": 1.0,
+        "basis": {
+          "S6OH00304.oppose": "24/48-hour reports"
+        }
+      }
+    ]
+  },
+  "sources": [
+    {
+      "title": "FEC: Independent expenditures in this race (Schedule E)",
+      "url": "https://www.fec.gov/data/independent-expenditures/?cycle=2026&candidate_id=S6OH00163&candidate_id=S6OH00304"
+    },
+    {
+      "title": "OpenFEC API",
+      "url": "https://api.open.fec.gov/developers/"
+    }
+  ]
+}
