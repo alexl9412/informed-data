@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-27T20:00:00Z",
+  "lastUpdated": "2026-12-30T12:53:54Z",
   "sourceUpdated": "2026-12-14",
   "congress": 120,
-  "background": "Before 2025, only two states had voluntarily redrawn their maps mid-decade since 1970, according to Ballotpedia. The current round began in 2025, when Texas enacted a new map and other states followed. On April 29, 2026, in *Louisiana v. Callais*, the U.S. Supreme Court held that Louisiana's map was an unconstitutional racial gerrymander, and that a map violates Section 2 of the Voting Rights Act only when the evidence strongly suggests a state intentionally drew districts to give minority voters less opportunity because of their race. After the ruling, Louisiana enacted a new map, Alabama's 2023 map took effect, and other states considered new maps.",
+  "background": "Before 2025, only two states had voluntarily redrawn their maps mid-decade since 1970, according to Ballotpedia. The current round began in 2025, when Texas enacted a new map and other states followed. On April 29, 2026, in *Louisiana v. Callais*, the U.S. Supreme Court held that Louisiana's map was an unconstitutional racial gerrymander, and that a map violates Section 2 of the Voting Rights Act only when the evidence strongly suggests a state intentionally drew districts to give minority voters less opportunity because of their race. After the ruling, Louisiana and Tennessee enacted new maps, Alabama's 2023 map took effect, and other states considered new maps.",
   "backgroundSources": [
     {
       "title": "Ballotpedia: Redistricting Ahead of the 2026 Elections",
@@ -53,11 +53,19 @@
       "events": [
         {
           "date": "2026-12-16",
-          "text": "The U.S. Supreme Court formally vacated the order that had blocked the 2023 map. Litigation over the map continues in the trial court.",
+          "text": "The U.S. Supreme Court vacated the trial court's May 26 rulings against the 2023 map as moot. Litigation over the map continues in the trial court.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "U.S. Supreme Court: Docket No. 26-117",
+              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-117.html"
+            },
+            {
+              "title": "U.S. Supreme Court: Docket No. 26-116",
+              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26-116.html"
+            },
+            {
+              "title": "All About Redistricting (Loyola Law School): Alabama",
+              "url": "https://redistricting.lls.edu/state/alabama/"
             }
           ]
         },
@@ -76,8 +84,8 @@
           "text": "The U.S. Supreme Court stayed that decision, allowing the 2023 map to be used in the four affected districts, whose primaries were postponed to August.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "U.S. Supreme Court: Docket No. 25A1314",
+              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25A1314.html"
             }
           ]
         },
@@ -86,8 +94,8 @@
           "text": "The federal court restored the court-drawn map.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "All About Redistricting (Loyola Law School): Alabama",
+              "url": "https://redistricting.lls.edu/state/alabama/"
             }
           ]
         },
@@ -124,12 +132,22 @@
       "summary": "California voters approved Proposition 50, which put a congressional map passed by the legislature in August 2025 in place of the map drawn by the state's redistricting commission. The map applies until the commission certifies new maps in 2031.",
       "events": [
         {
-          "date": "2026-01",
-          "text": "A three-judge federal court declined to block the map.",
+          "date": "2026-02-04",
+          "text": "The U.S. Supreme Court denied a request to block the map while the case is appealed.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "U.S. Supreme Court: Docket No. 25A839",
+              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25A839.html"
+            }
+          ]
+        },
+        {
+          "date": "2026-01-14",
+          "text": "A three-judge federal court declined to block the map in *Tangipa v. Newsom*.",
+          "sources": [
+            {
+              "title": "All About Redistricting (Loyola Law School): California",
+              "url": "https://redistricting.lls.edu/state/california/"
             }
           ]
         },
@@ -148,8 +166,8 @@
           "text": "The governor signed the proposed constitutional amendment and the map bill (AB 604), and the measure went to a Nov. 4 special election.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "All About Redistricting (Loyola Law School): California",
+              "url": "https://redistricting.lls.edu/state/california/"
             }
           ]
         }
@@ -176,8 +194,8 @@
           "text": "A state trial court declined to block the map. Challenges in state and federal court are pending.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "All About Redistricting (Loyola Law School): Florida",
+              "url": "https://redistricting.lls.edu/state/florida/"
             }
           ]
         },
@@ -221,21 +239,25 @@
       "events": [
         {
           "date": "2026-12-12",
-          "text": "Congressional general elections were held under the new map.",
+          "text": "General elections were held in the 5th and 6th Districts, where no candidate won a majority in the Nov. 3 primary.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "Roll Call: Louisiana Runoffs (Dec. 12, 2026)",
+              "url": "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment"
             }
           ]
         },
         {
           "date": "2026-11-03",
-          "text": "Congressional primaries were held under the new map.",
+          "text": "Congressional primaries were held under the new map, with candidates of all parties on one ballot.",
           "sources": [
             {
               "title": "NCSL: Changing the Maps",
               "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            },
+            {
+              "title": "Roll Call: Louisiana Runoffs (Dec. 12, 2026)",
+              "url": "https://rollcall.com/2026/12/12/louisiana-republicans-runoff-elections-miguez-firment"
             }
           ]
         },
@@ -251,11 +273,11 @@
         },
         {
           "date": "2026-05-04",
-          "text": "At Louisiana's request, the U.S. Supreme Court issued its judgment in *Louisiana v. Callais* immediately, instead of after the usual waiting period, so the legislature could redistrict.",
+          "text": "At the request of the plaintiffs in *Callais*, which Louisiana didn't oppose, the U.S. Supreme Court issued its judgment immediately instead of after the usual waiting period.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "U.S. Supreme Court: *Callais v. Louisiana*, No. 25A1197 (May 4, 2026)",
+              "url": "https://www.supremecourt.gov/opinions/25pdf/25a1197_h31i.pdf"
             }
           ]
         },
@@ -264,8 +286,8 @@
           "text": "The governor suspended the congressional primaries already underway.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "All About Redistricting (Loyola Law School): Louisiana",
+              "url": "https://redistricting.lls.edu/state/louisiana/"
             }
           ]
         },
@@ -314,8 +336,8 @@
           "text": "A three-judge federal court declined to block the map.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "All About Redistricting (Loyola Law School): North Carolina",
+              "url": "https://redistricting.lls.edu/state/north-carolina/"
             }
           ]
         },
@@ -504,18 +526,18 @@
           "text": "An effort to repeal Proposition 4 by ballot initiative failed to gather enough signatures to qualify.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "All About Redistricting (Loyola Law School): Utah",
+              "url": "https://redistricting.lls.edu/state/utah/"
             }
           ]
         },
         {
-          "date": "2026-02",
-          "text": "Courts ruled against lawmakers' appeal of the order.",
+          "date": "2026-02-20",
+          "text": "The Utah Supreme Court dismissed the legislature's appeal for lack of jurisdiction, leaving the court-ordered map in place.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "Utah News Dispatch: Utah Supreme Court Rejects Legislature's Redistricting Appeal (Feb. 20, 2026)",
+              "url": "https://utahnewsdispatch.com/2026/02/20/utah-supreme-court-rejects-legislature-redistricting-appeal-court-ordered-map-still-stands/"
             }
           ]
         },
@@ -534,8 +556,8 @@
           "text": "The legislature passed a new map (SB 1012) and new redistricting criteria (SB 1011).",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "All About Redistricting (Loyola Law School): Utah",
+              "url": "https://redistricting.lls.edu/state/utah/"
             }
           ]
         },
@@ -544,8 +566,8 @@
           "text": "A state court struck down the congressional map, holding that the legislature had overridden the redistricting process voters adopted with Proposition 4.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "All About Redistricting (Loyola Law School): Utah",
+              "url": "https://redistricting.lls.edu/state/utah/"
             }
           ]
         }
@@ -565,33 +587,33 @@
       "state": "MO",
       "status": "blocked",
       "mapInEffect": "2022 map",
-      "summary": "Missouri adopted a new congressional map in 2025, and opponents petitioned for a referendum to repeal it. The 2026 primaries were held under the 2025 map. The Missouri Supreme Court then ruled the referendum valid and paused the map until the vote, and the U.S. Supreme Court stayed federal court orders that would have restored it. Voters repealed the map in November 2026, with 61% voting against it, and the 2022 map is in effect.",
+      "summary": "Missouri adopted a new congressional map in 2025, and opponents petitioned for a referendum to repeal it. The 2026 primaries were held under the 2025 map. The Missouri Supreme Court then ruled the referendum valid and paused the map until the vote, and the U.S. Supreme Court stayed federal court orders that would have restored it. Voters repealed the map in November 2026, with 61.8% voting against it, and the 2022 map is in effect.",
       "events": [
         {
-          "date": "2026-12",
+          "date": "2026-12-18",
           "text": "People Not Politicians, the group behind the referendum, asked the U.S. Supreme Court to vacate a federal appeals court ruling on the 2025 map as moot.",
           "sources": [
             {
-              "title": "ABC 17 News: Group Asks Supreme Court to Vacate Ruling (Dec. 25, 2026)",
-              "url": "https://abc17news.com/politics/missouri-politics/2026/12/25/group-urges-supreme-court-to-vacate-lower-courts-missouri-first-congressional-map-ruling/"
+              "title": "Democracy Docket: Missouri Voting Advocates Ask Supreme Court to Erase 8th Circuit Ruling (Dec. 18, 2026)",
+              "url": "https://www.democracydocket.com/news-alerts/missouri-voting-advocates-ask-supreme-court-to-erase-8th-circuit-ruling-after-voters-kill-gop-map/"
             },
             {
-              "title": "News Tribune: Group Asks Supreme Court to Vacate Ruling (Dec. 25, 2026)",
-              "url": "https://www.newstribune.com/news/2026/dec/25/group-asks-supreme-court-to-vacate-ruling-on/"
+              "title": "ABC 17 News: Group Asks Supreme Court to Vacate Ruling (Dec. 25, 2026)",
+              "url": "https://abc17news.com/politics/missouri-politics/2026/12/25/group-urges-supreme-court-to-vacate-lower-courts-missouri-first-congressional-map-ruling/"
             }
           ]
         },
         {
           "date": "2026-11-03",
-          "text": "Voters repealed the 2025 map, rejecting Proposition A.",
+          "text": "Voters repealed the 2025 map, rejecting Proposition A, 61.8% to 38.2%.",
           "sources": [
             {
               "title": "Ballotpedia: Missouri Congressional Map Referendum (2026)",
               "url": "https://ballotpedia.org/Missouri_Congressional_Map_Referendum_(2026)"
             },
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "Ballotpedia News: New Congressional Maps in Nine States (Nov. 25, 2026)",
+              "url": "https://news.ballotpedia.org/2026/11/25/democrats-on-track-to-net-16-to-18-u-s-house-seats-in-nine-states-that-used-new-congressional-maps-this-year-2/"
             }
           ]
         },
@@ -600,8 +622,8 @@
           "text": "The U.S. Supreme Court stayed that order, so the 2022 map was used in the 2026 general election.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "U.S. Supreme Court: Docket No. 26A388",
+              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26A388.html"
             }
           ]
         },
@@ -610,8 +632,8 @@
           "text": "A federal appeals court directed that the 2025 map be restored, and the trial court ordered it the same day.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "All About Redistricting (Loyola Law School): Missouri",
+              "url": "https://redistricting.lls.edu/state/missouri/"
             }
           ]
         },
@@ -620,8 +642,8 @@
           "text": "The U.S. Supreme Court stayed a federal court order that would have reinstated the 2025 map.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "U.S. Supreme Court: Docket No. 26A326",
+              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/26A326.html"
             }
           ]
         },
@@ -630,8 +652,8 @@
           "text": "The U.S. Supreme Court declined to stay the Missouri Supreme Court's decision.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "All About Redistricting (Loyola Law School): Missouri",
+              "url": "https://redistricting.lls.edu/state/missouri/"
             }
           ]
         },
@@ -680,8 +702,8 @@
           "text": "The governor signed a new congressional map into law.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "Missouri Office of Administration: 2025 U.S. Congressional House Maps",
+              "url": "https://budplan.oa.mo.gov/redistricting-office/2025-us-congressional-house-maps"
             }
           ]
         }
@@ -708,12 +730,26 @@
       "summary": "The legislature twice approved a constitutional amendment that would let it draw new congressional maps in place of the state's redistricting commission, and voters approved it in April 2026. The Virginia Supreme Court then held that the amendment violated the state constitution, because the November 2025 election was already underway when the legislature first approved it. The 2021 map remains in effect.",
       "events": [
         {
+          "date": "2026-05-15",
+          "text": "The U.S. Supreme Court denied a request to stay the Virginia Supreme Court's ruling.",
+          "sources": [
+            {
+              "title": "U.S. Supreme Court: Docket No. 25A1240",
+              "url": "https://www.supremecourt.gov/docket/docketfiles/html/public/25A1240.html"
+            }
+          ]
+        },
+        {
           "date": "2026-05-08",
-          "text": "The Virginia Supreme Court struck down the amendment and the 2026 map. The U.S. Supreme Court later denied review.",
+          "text": "The Virginia Supreme Court struck down the amendment and the 2026 map.",
           "sources": [
             {
               "title": "NCSL: Changing the Maps",
               "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            },
+            {
+              "title": "Virginia Mercury: Supreme Court of Virginia Strikes Down Redistricting Amendment (May 8, 2026)",
+              "url": "https://virginiamercury.com/2026/05/08/supreme-court-of-virginia-strikes-down-redistricting-amendment-keeps-current-maps-in-place/"
             }
           ]
         },
@@ -722,8 +758,8 @@
           "text": "Voters approved the amendment in a special election.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "All About Redistricting (Loyola Law School): Virginia",
+              "url": "https://redistricting.lls.edu/state/virginia/"
             }
           ]
         },
@@ -732,8 +768,8 @@
           "text": "The legislature passed, and the governor signed, a congressional map (HB 29) to take effect if voters approved the amendment.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "All About Redistricting (Loyola Law School): Virginia",
+              "url": "https://redistricting.lls.edu/state/virginia/"
             }
           ]
         },
@@ -742,8 +778,8 @@
           "text": "The legislature approved the amendment a second time (HJ 4), in its regular session.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "All About Redistricting (Loyola Law School): Virginia",
+              "url": "https://redistricting.lls.edu/state/virginia/"
             }
           ]
         },
@@ -752,8 +788,8 @@
           "text": "The legislature first approved the amendment (HJ 6007), in a special session.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "All About Redistricting (Loyola Law School): Virginia",
+              "url": "https://redistricting.lls.edu/state/virginia/"
             }
           ]
         }
@@ -800,8 +836,8 @@
           "text": "A state court blocked the amendment from the ballot, ruling its summary misleading.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "All About Redistricting (Loyola Law School): Maryland",
+              "url": "https://redistricting.lls.edu/state/maryland/"
             }
           ]
         },
@@ -812,6 +848,10 @@
             {
               "title": "NCSL: Changing the Maps",
               "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            },
+            {
+              "title": "All About Redistricting (Loyola Law School): Maryland",
+              "url": "https://redistricting.lls.edu/state/maryland/"
             }
           ]
         },
@@ -830,8 +870,8 @@
           "text": "The House passed HB 488, which would have drawn a new congressional map.",
           "sources": [
             {
-              "title": "NCSL: Changing the Maps",
-              "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+              "title": "All About Redistricting (Loyola Law School): Maryland",
+              "url": "https://redistricting.lls.edu/state/maryland/"
             }
           ]
         }
@@ -907,17 +947,41 @@
     },
     {
       "state": "GA",
-      "status": "noChange",
+      "status": "litigationPending",
       "mapInEffect": "2023 map",
-      "summary": "Georgia's legislature enacted its current congressional map in December 2023 after a federal court found its 2021 map violated the Voting Rights Act. After *Louisiana v. Callais*, the governor called a special session to consider new maps for the 2028 elections, but the legislature declined to take up redistricting.",
+      "summary": "Georgia's legislature enacted its current congressional map in December 2023 after a federal court found its 2021 map violated the Voting Rights Act, and the 2023 map was used in the 2024 and 2026 elections. In August 2026, a federal appeals court vacated that finding in light of *Louisiana v. Callais* and returned the case to the trial court, which paused it in November. Sources disagree on which map applies in 2028: the 2023 law suspended the 2021 map rather than repealing it, and All About Redistricting says the 2021 map will be used after 2026 unless the trial court blocks it again. The governor called a special session in June 2026 to consider new maps for 2028, but the legislature declined to take up redistricting.",
       "events": [
         {
+          "date": "2026-11-05",
+          "text": "The federal trial court paused the lawsuits over the 2021 map, after the election of a new secretary of state and attorney general who take office in January 2027.",
+          "sources": [
+            {
+              "title": "Atlanta Journal-Constitution: The Fight Over Georgia's Political Maps Isn't Over (Dec. 3, 2026)",
+              "url": "https://www.ajc.com/politics/2026/12/the-fight-over-georgias-political-maps-isnt-over/"
+            }
+          ]
+        },
+        {
+          "date": "2026-11",
+          "text": "The governor decided not to call another special session to redraw maps for 2028.",
+          "sources": [
+            {
+              "title": "Atlanta Journal-Constitution: The Fight Over Georgia's Political Maps Isn't Over (Dec. 3, 2026)",
+              "url": "https://www.ajc.com/politics/2026/12/the-fight-over-georgias-political-maps-isnt-over/"
+            }
+          ]
+        },
+        {
           "date": "2026-08-25",
-          "text": "The U.S. Court of Appeals for the Eleventh Circuit vacated the rulings that had found the 2021 map violated the Voting Rights Act, citing *Louisiana v. Callais*.",
+          "text": "The U.S. Court of Appeals for the Eleventh Circuit vacated the rulings that had found the 2021 map violated the Voting Rights Act, and returned the case to the trial court to reconsider in light of *Louisiana v. Callais*.",
           "sources": [
             {
               "title": "All About Redistricting (Loyola Law School): Georgia",
               "url": "https://redistricting.lls.edu/state/georgia/"
+            },
+            {
+              "title": "Atlanta Journal-Constitution: The Fight Over Georgia's Political Maps Isn't Over (Dec. 3, 2026)",
+              "url": "https://www.ajc.com/politics/2026/12/the-fight-over-georgias-political-maps-isnt-over/"
             }
           ]
         },
@@ -972,6 +1036,10 @@
         {
           "title": "Ballotpedia: Redistricting in Georgia",
           "url": "https://ballotpedia.org/Redistricting_in_Georgia"
+        },
+        {
+          "title": "Atlanta Journal-Constitution: The Fight Over Georgia's Political Maps Isn't Over (Dec. 3, 2026)",
+          "url": "https://www.ajc.com/politics/2026/12/the-fight-over-georgias-political-maps-isnt-over/"
         }
       ]
     },
@@ -1013,7 +1081,7 @@
       "state": "MS",
       "status": "noChange",
       "mapInEffect": "2022 map",
-      "summary": "Mississippi enacted new state legislative maps in a December 2026 special session. Its congressional map didn't change.",
+      "summary": "Mississippi enacted new state legislative maps in a December 2026 special session. Its congressional map didn't change. The governor's call for the December special session excluded congressional redistricting.",
       "events": [
         {
           "date": "2026-12-11",
@@ -1022,6 +1090,16 @@
             {
               "title": "NCSL: Changing the Maps",
               "url": "https://www.ncsl.org/redistricting-and-census/changing-the-maps-tracking-mid-decade-redistricting"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-07",
+          "text": "The governor called a special session on state legislative maps, stating that the call did not include congressional redistricting \"at this time.\"",
+          "sources": [
+            {
+              "title": "Mississippi Free Press: Reeves Calls Special Session to Redraw Legislative Maps (Dec. 7, 2026)",
+              "url": "https://www.mississippifreepress.org/gov-tate-reeves-calls-special-session-to-redraw-the-mississippi-legislatures-district-maps-2/"
             }
           ]
         }
@@ -1145,8 +1223,48 @@
       "state": "WI",
       "status": "litigationPending",
       "mapInEffect": "2022 map",
-      "summary": "Two lawsuits in state court challenge Wisconsin's congressional map, one alleging undue partisanship and the other an anti-competitive gerrymander. In 2025, the Wisconsin Supreme Court declined to reconsider the map before the 2026 elections. The map adopted in 2022 remains in effect while the cases are pending.",
+      "summary": "Two lawsuits in state court challenge Wisconsin's congressional map, one alleging undue partisanship and the other an anti-competitive gerrymander. Three-judge panels ruled against both challenges in 2026, and the Wisconsin Supreme Court heard the appeals in September 2026. The map adopted in 2022 remains in effect while the appeals are pending.",
       "events": [
+        {
+          "date": "2026-09-16",
+          "text": "The Wisconsin Supreme Court heard arguments in the appeals of both cases.",
+          "sources": [
+            {
+              "title": "WEAU: Wisconsin Supreme Court Hears Congressional Redistricting Cases (Sept. 16, 2026)",
+              "url": "https://www.weau.com/2026/09/16/wisconsin-supreme-court-hears-congressional-redistricting-cases/"
+            }
+          ]
+        },
+        {
+          "date": "2026-04",
+          "text": "A three-judge panel ruled for the defendants in *Wisconsin Business Leaders for Democracy*.",
+          "sources": [
+            {
+              "title": "Urban Milwaukee: Two Cases Challenging Wisconsin's Congressional Districts (May 10, 2026)",
+              "url": "https://urbanmilwaukee.com/2026/05/10/data-wonk-the-impact-of-two-cases-challenging-wisconsins-congressional-districts/"
+            }
+          ]
+        },
+        {
+          "date": "2026-03-31",
+          "text": "A three-judge panel dismissed *Bothfeld*.",
+          "sources": [
+            {
+              "title": "Urban Milwaukee: Two Cases Challenging Wisconsin's Congressional Districts (May 10, 2026)",
+              "url": "https://urbanmilwaukee.com/2026/05/10/data-wonk-the-impact-of-two-cases-challenging-wisconsins-congressional-districts/"
+            }
+          ]
+        },
+        {
+          "date": "2025-11-25",
+          "text": "The Wisconsin Supreme Court appointed a three-judge panel to hear each case.",
+          "sources": [
+            {
+              "title": "Wisconsin Justice Initiative: Twin Cases Challenging Congressional Maps Move Forward (Dec. 3, 2025)",
+              "url": "https://www.wjiinc.org/blog/the-scow-docket-twin-cases-challenging-congressional-maps-move-forward"
+            }
+          ]
+        },
         {
           "date": "2025-06-25",
           "text": "The Wisconsin Supreme Court declined to reconsider the congressional map before the 2026 elections.",
