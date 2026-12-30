@@ -1,16 +1,17 @@
 {
-  "lastUpdated": "2026-12-30T12:00:00Z",
+  "lastUpdated": "2026-12-30T13:41:09Z",
   "acronyms": [
-    "AAPI", "AARP", "ACLU", "AFL-CIO", "AFSCME", "AFT", "AIPAC", "AMA", "BIPAC", "CEO", "CLF", "CPAC", "CWA",
-    "DCCC", "DGA", "DMFI", "DNC", "DSCC", "GOP", "HMP", "IAFF", "IBEW", "II", "III", "IUOE", "IV", "JFC",
-    "LGBTQ", "LLC", "LLP", "LP", "MAGA", "NAACP", "NAHB", "NAR", "NARAL", "NEA", "NFIB", "NRA", "NRCC",
-    "NRSC", "PAC", "RGA", "RNC", "SEIU", "SLF", "SPA", "UAW", "UFCW", "US", "USA", "USW"
+    "AAPI", "AARP", "ACLU", "AFL-CIO", "AFSCME", "AFT", "AIPAC", "AMA", "BIPAC", "CEO", "CLF", "CPAC",
+    "CWA", "DCCC", "DGA", "DMFI", "DNC", "DSCC", "GOP", "HMP", "IAFF", "IBEW", "II", "III", "IUOE", "IV",
+    "JFC", "LGBTQ", "LLC", "LLP", "LP", "MAGA", "NAACP", "NAHB", "NAR", "NARAL", "NEA", "NFIB", "NRA",
+    "NRCC", "NRSC", "PAC", "RGA", "RNC", "SEIU", "SLF", "SPA", "UAW", "UFCW", "US", "USA", "USW"
   ],
   "words": {
     "ACTBLUE": "ActBlue",
     "CORP": "Corp.",
     "INC": "Inc.",
-    "WINRED": "WinRed"
+    "WINRED": "WinRed",
+    "WINSENATE": "WinSenate"
   },
   "names": {
     "EMILYS LIST": "EMILY's List",
